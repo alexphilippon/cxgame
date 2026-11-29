@@ -1,141 +1,144 @@
-SUN 29 NOV 2026                                                                                                                      CYCLO-CROSS
-Start time: 14:30                                                                                                                         Men Elite
+SUN 29 NOV 2026
+Start time: 14:30                                                                                                                                                     Men Elite
 
 
-                                                                          Entries
-    Nr Name / Team                                       NAT   YOB WCS     UCI       Nr Name / Team                            NAT   YOB WCS   UCI
-     2 DEL GROSSO Tibor                                  NED   2003         5        31 SOMMER Lars                            SUI   2002      54
-   NCh ALPECIN-PREMIER TECH
+                                                                                 Start Order
+ Line         Nr Name / Team                                           NAT     WCS    UCI     Line       Nr Name / Team                                       NAT    WCS    UCI
+   1          11 NYS Thibau                                            BEL       1      3       5        25 DEBORD     Romain                                FRA            57
+            WCL BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS                                               AS BIKE RACING / FRANCE LITERIE
 
-     3 NIEUWENHUIS
-       HEIZOMAT - CUBE
-                       Joris                             NED   1996         8        32 DEGENKOLB
-                                                                                        HEIZOMAT - CUBE
-                                                                                                        Hannes                 GER   2004      106
+   1           2 DEL GROSSO Tibor                                      NED       2      5       5        26 JOT Matéo                                        FRA            60
+             NCh ALPECIN-PREMIER TECH
 
-     4 HENDRIKX Mees
-         TEAM BOMBA JOIN
-                                                         NED   2000        11        33 KUSCHLA Silas                          GER   2004      113
+   1          12 VANTHOURENHOUT          Michael
+                 PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM
+                                                                       BEL       3      4       5        44 RÍMAN   Jakub
+                                                                                                            ATT INVESTMENTS
+                                                                                                                                                             CZE            73
 
-     5 KAMP Ryan
-         TEAM BOMBA JOIN
-                                                         NED   2000        15        34 HERRMANN Lukas
-                                                                                           HEIZOMAT - CUBE
-                                                                                                                               GER   2001      163
+   1          40 MASON Cameron                                         GBR       4     13       5        53 RISBERG David                                    SWE            76
+             NCh 777tv CX TEAM                                                                           NCh
 
-     6 HAVERDINGS David
-         ALPECIN-PREMIER TECH DEVELOPMENT TEAM
-                                                         NED   2004        29        35 KÖPSEL Jonas
-                                                                                           RADSPORT NAGEL CX TEAM
-                                                                                                                               GER   2002      202
+   1          15 MICHELS Jente
+                   ALPECIN-PREMIER TECH DEVELOPMENT TEAM
+                                                                       BEL       5     14       5        56 ULÍK Matej
+                                                                                                         NCh
+                                                                                                                                                             SVK            85
 
-     7 VAN  LIEROP Danny
-       HEIZOMAT - CUBE
-                                                         NED   2003        39        36 LENNÉ Arthur                           GER   2001
+   1          28 ORTS LLORET Felipe                                    ESP       6      6       5        51 FREDERICK Ben                                    USA            88
+             NCh
 
-     8 DELNOIJE Remon                                    NED   2001        178       37 LENNÉ Gustav                           GER   2004
+   1          18 MEEUSSEN Witse                                        BEL       7     25       5        45 KERL Maximilian                                  CZE            92
+                   CRELAN-CORENDON                                                                             FANY GASTRO_INTEGRAY_L27
 
-  S- 9 STORMS Miel                                       NED   2002        182       38 BERTOLINI Gioele
-                                                                                           ALE CX TEAM
-                                                                                                                               ITA   1995      36
+   1          14 KUYPERS Gerben
+                   PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM
+                                                                       BEL       8     10       5        32 DEGENKOLB Hannes
+                                                                                                               HEIZOMAT - CUBE
+                                                                                                                                                             GER            106
 
-    10 VANDEPUTTE Niels
-         ALPECIN-PREMIER TECH DEVELOPMENT TEAM
-                                                         BEL   2000         2        39 CEOLIN Federico
-                                                                                           FAS AIRPORT SERVICES - GUERCIOTTI
-                                                                                                                               ITA   2000      38
-    11 NYS Thibau                                        BEL   2002         3        40 MASON Cameron                          GBR   2000      13
-   CCh BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS                                 NCh 777tv CX TEAM
-         VANTHOURENHOUT Michael
-    12 PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING      BEL   1993         4        41 MEIN Thomas                            GBR   1999      50
-                                                                                           HOPE FACTORY RACING
-         TEAM
+   2          30 KUHN Kevin                                            SUI       9     12       6        33 KUSCHLA Silas                                    GER            113
+             NCh HEIZOMAT - CUBE
 
-    13 WYSEURE    Joran
-       CRELAN-CORENDON
-                                                         BEL   2001         7        42 BOROŠ   Michael
-                                                                                        KASPER CRYPTO4ME
-                                                                                                                               CZE   1992      22
-         KUYPERS Gerben
-    14 PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING      BEL   2000        10        43 FIALA Matyáš                           CZE   2003      43
-         TEAM
+   2          13 WYSEURE Joran
+                   CRELAN-CORENDON
+                                                                       BEL      11      7       6        59 HARVEY Dean
+                                                                                                         NCh
+                                                                                                                                                              IRL           152
 
-    15 MICHELS    Jente
-       ALPECIN-PREMIER TECH DEVELOPMENT TEAM
-                                                         BEL   2003        14        44 RÍMAN   Jakub
-                                                                                        ATT INVESTMENTS
-                                                                                                                               CZE   2000      73
+   2           4 HENDRIKX    Mees
+                 TEAM BOMBA JOIN
+                                                                       NED      12     11       6        34 HERRMANN      Lukas
+                                                                                                            HEIZOMAT - CUBE
+                                                                                                                                                             GER            163
 
-    16 SWEECK Laurens
-         CRELAN-CORENDON
-                                                         BEL   1993        17        45 KERL Maximilian
-                                                                                           FANY GASTRO_INTEGRAY_L27
-                                                                                                                               CZE   2004      92
+   2           3 NIEUWENHUIS Joris                                     NED      13      8       6        52 JUNGE Frederick                                  USA            174
+                   HEIZOMAT - CUBE
 
- S- 17 VANDEBOSCH Toon
-         CRELAN-CORENDON
-                                                         BEL   1999        21        46 JINDRICH Pavel                         CZE   2003      183
+   2          42 BOROŠ Michael                                         CZE      14     22       6         8 DELNOIJE Remon                                   NED            178
+                   KASPER CRYPTO4ME
 
-    18 MEEUSSEN    Witse
-       CRELAN-CORENDON
-                                                         BEL   2001        25        47 CERNÝ   Patrik
-                                                                                        EXPRES CZ - ELMTRADE TEAM KOLÍN
-                                                                                                                               CZE   2004      248
+   2          10 VANDEPUTTE Niels
+                   ALPECIN-PREMIER TECH DEVELOPMENT TEAM
+                                                                       BEL      16      2       6        46 JINDRICH Pavel                                   CZE            183
 
-    19 VAN DE PUTTE Victor
-       CHARLES LIEGEOIS CS TEAM
-                                                         BEL   2002        45        48 BRUNNER Eric
-                                                                                     CCh COMPETITIVE EDGE RACING
-                                                                                                                               USA   1998      40
+   2           5 KAMP Ryan
+                   TEAM BOMBA JOIN
+                                                                       NED      24     15       6        57 BRUYNSEELS Dries
+                                                                                                               BRUDEK DUKLA BRATISLAVA
+                                                                                                                                                             SVK            201
 
- S- 20 JANSSEN Wout                                      BEL   2002        49        49 STROHMEYER Andrew
-                                                                                           COMPETITIVE EDGE RACING
-                                                                                                                               USA   2002      47
+   2          16 SWEECK   Laurens
+                 CRELAN-CORENDON
+                                                                       BEL      21     17       6        35 KÖPSEL   Jonas
+                                                                                                            RADSPORT NAGEL CX TEAM
+                                                                                                                                                             GER            202
 
-    21 BELLENS Jarno
-         BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS
-                                                         BEL   2000        291       50 ZAKRAJSEK Dylan
-                                                                                           COMPETITIVE EDGE RACING
-                                                                                                                               USA   2003      56
+   3          22 GROSLAMBERT       Martin
+                 SEBMOTOBIKES CX TEAM
+                                                                       FRA      18     28       7        47 CERNÝ   Patrik
+                                                                                                            EXPRES CZ - ELMTRADE TEAM KOLÍN
+                                                                                                                                                             CZE            248
 
-    22 GROSLAMBERT Martin
-         SEBMOTOBIKES CX TEAM
-                                                         FRA   2002        28        51 FREDERICK Ben                          USA   1989      88
+   3           6 HAVERDINGS David                                      NED             29       7        27 DUBAU Lucas                                      FRA            253
+                   ALPECIN-PREMIER TECH DEVELOPMENT TEAM
 
-    23 GABRIEL   Timothé
-       TEAM CX TPM
-                                                         FRA   2002        31        52 JUNGE Frederick                        USA   1996      174
+   3          55 KONWA Marek                                           POL      19     30       7        21 BELLENS    Jarno
+                                                                                                            BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS
+                                                                                                                                                              BEL           291
 
-    24 LELANDAIS     Rémi
-       AS BIKE RACING / FRANCE LITERIE
-                                                         FRA   2002        32        53 RISBERG David
-                                                                                     NCh
-                                                                                                                               SWE   1999      76
+   3          23 GABRIEL Timothé                                       FRA             31       7        36 LENNÉ Arthur                                     GER
+                   TEAM CX TPM
 
-    25 DEBORD     Romain
-       AS BIKE RACING / FRANCE LITERIE
-                                                         FRA   2004        57        54 GROENENDAAL Bailey                     DEN   2003      37
+   3          24 LELANDAIS Rémi
+                   AS BIKE RACING / FRANCE LITERIE
+                                                                       FRA             32       7        58 BRŠEL Samuel
+                                                                                                               BRUDEK DUKLA BRATISLAVA
+                                                                                                                                                             SVK
 
-    26 JOT Matéo                                         FRA   2003        60        55 KONWA Marek                            POL   1990      30
+   3          29 MIRA BONASTRE Raul
+                   NESTA - MMR CYCLING TEAM
+                                                                       ESP             33
 
-    27 DUBAU Lucas                                       FRA   1996        253       56 ULÍK Matej                             SVK   1997      85
-                                                                                     NCh DUKLA BANSKA BYSTRICA
-    28 ORTS LLORET Felipe                                ESP   1995         6        57 BRUYNSEELS Dries                       SVK   2001      201
-   NCh                                                                                     BRUDEK DUKLA BRATISLAVA
+   3          38 BERTOLINI Gioele                                      ITA             36
+                   ALE CX TEAM
 
-    29 MIRA   BONASTRE Raul
-       NESTA - MMR CYCLING TEAM
-                                                         ESP   2004        33        58 BRŠEL   Samuel
-                                                                                        BRUDEK DUKLA BRATISLAVA
-                                                                                                                               SVK   2001
-    30 KUHN Kevin                                        SUI   1998        12        59 HARVEY Dean                            IRL   2003      152
-   NCh HEIZOMAT - CUBE                                                               NCh
+   3          54 GROENENDAAL Bailey                                    DEN      22     37
 
+   4          39 CEOLIN   Federico
+                 FAS AIRPORT SERVICES - GUERCIOTTI
+                                                                       ITA             38
 
-Entries / Nations: 58 / 15
+   4           7 VAN LIEROP Danny
+                   HEIZOMAT - CUBE
+                                                                       NED      20     39
+
+   4          48 BRUNNER Eric                                          USA             40
+             CCh COMPETITIVE EDGE RACING
+
+   4          43 FIALA Matyáš                                          CZE             43
+
+   4          19 VAN DE PUTTE Victor
+                 CHARLES LIEGEOIS CS TEAM
+                                                                       BEL      25     45
+
+   4          41 MEIN  Thomas
+                 HOPE FACTORY RACING
+                                                                       GBR             50
+
+   4          31 SOMMER Lars                                           SUI             54
+
+   4          50 ZAKRAJSEK Dylan                                       USA             56
+                   COMPETITIVE EDGE RACING
 
 
+Entries / Nations: 53 / 15
+
+  Legend:
+  NCh: National Champion                   WCL: World Cup Leader             CCh: Continental Champion                N: National Outfit      NAT: Nation   UCI: UCI Rank
 
 
-Timing and results provided by ChronoRace                      Report created TUE 24 NOV 2026 12:45                                         Page 1/2
+
+
+Timing and results provided by ChronoRace                              Report created SAT 28 NOV 2026 17:23                                                          Page 14/14
 
