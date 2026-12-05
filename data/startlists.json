@@ -6704,6 +6704,480 @@
      "nat": "IRL"
     }
    ]
+  },
+  "E11-ELI-F": {
+   "source": "https://www.superprestigecyclocross.be/storage/programs/file_participants/421/421.pdf?t=1796384489",
+   "fetched": "2026-12-05T20:21:57.961Z",
+   "start": [
+    {
+     "bib": 1,
+     "ath": "marion-norbert-riberolle",
+     "name": "NORBERT RIBEROLLE Marion",
+     "nat": "BEL"
+    },
+    {
+     "bib": 2,
+     "ath": "amandine-fouquenet",
+     "name": "FOUQUENET Amandine",
+     "nat": "FRA"
+    },
+    {
+     "bib": 3,
+     "ath": "manon-bakker",
+     "name": "BAKKER Manon",
+     "nat": "NED"
+    },
+    {
+     "bib": 4,
+     "ath": "aniek-van-alphen",
+     "name": "VAN ALPHEN Aniek",
+     "nat": "NED"
+    },
+    {
+     "bib": 5,
+     "ath": "inge-van-der-heijden",
+     "name": "VAN DER HEIJDEN Inge",
+     "nat": "NED"
+    },
+    {
+     "bib": 6,
+     "ath": "marie-schreiber",
+     "name": "SCHREIBER Marie",
+     "nat": "LUX"
+    },
+    {
+     "bib": 7,
+     "ath": "denise-betsema",
+     "name": "BETSEMA Denise",
+     "nat": "NED"
+    },
+    {
+     "bib": 8,
+     "ath": "julie-brouwers",
+     "name": "BROUWERS Julie",
+     "nat": "BEL"
+    },
+    {
+     "bib": 9,
+     "ath": "helene-clauzel",
+     "name": "CLAUZEL Hélène",
+     "nat": "FRA"
+    },
+    {
+     "bib": 10,
+     "ath": "rebecca-gariboldi",
+     "name": "GARIBOLDI Rebecca",
+     "nat": "ITA"
+    },
+    {
+     "bib": 11,
+     "ath": "kiona-crabbe",
+     "name": "CRABBÉ Kiona",
+     "nat": "BEL"
+    },
+    {
+     "bib": 12,
+     "ath": "perrine-clauzel",
+     "name": "CLAUZEL Perrine",
+     "nat": "FRA"
+    },
+    {
+     "bib": 13,
+     "ath": "zita-peeters",
+     "name": "PEETERS Zita",
+     "nat": "BEL"
+    },
+    {
+     "bib": 14,
+     "ath": "anniek-mos",
+     "name": "MOS Anniek",
+     "nat": "NED"
+    },
+    {
+     "bib": 15,
+     "ath": "noi-moes",
+     "name": "MOES Noï",
+     "nat": "NED"
+    },
+    {
+     "bib": 16,
+     "ath": "liese-geuens",
+     "name": "GEUENS Liese",
+     "nat": "BEL"
+    },
+    {
+     "bib": 17,
+     "ath": "emeline-detilleux",
+     "name": "DETILLEUX Emeline",
+     "nat": "BEL"
+    },
+    {
+     "bib": 18,
+     "ath": "lara-defour",
+     "name": "DEFOUR Lara",
+     "nat": "BEL"
+    },
+    {
+     "bib": 19,
+     "ath": "kim-van-de-steene",
+     "name": "VAN DE STEENE Kim",
+     "nat": "BEL"
+    },
+    {
+     "bib": 20,
+     "ath": "lisa-maes",
+     "name": "MAES Lisa",
+     "nat": "BEL"
+    },
+    {
+     "bib": 21,
+     "ath": "juline-delcommune",
+     "name": "DELCOMMUNE Juline",
+     "nat": "BEL"
+    },
+    {
+     "bib": 22,
+     "ath": "pem-hoefmans",
+     "name": "HOEFMANS Pem",
+     "nat": "NED"
+    },
+    {
+     "bib": 23,
+     "ath": "sara-sonnemans",
+     "name": "SONNEMANS Sara",
+     "nat": "NED"
+    },
+    {
+     "bib": 24,
+     "ath": "nette-coppens",
+     "name": "COPPENS Nette",
+     "nat": "BEL"
+    },
+    {
+     "bib": 25,
+     "ath": "roxanne-porlier",
+     "name": "PORLIER Roxanne",
+     "nat": "FRA"
+    },
+    {
+     "bib": 26,
+     "ath": "jana-dobbelaere",
+     "name": "DOBBELAERE Jana",
+     "nat": "BEL"
+    },
+    {
+     "bib": 27,
+     "ath": "alana-polfliet",
+     "name": "POLFLIET Alana",
+     "nat": "BEL"
+    },
+    {
+     "bib": 28,
+     "ath": "selena-bas",
+     "name": "BAS Selena",
+     "nat": "NED"
+    },
+    {
+     "bib": 29,
+     "ath": "tine-rombouts",
+     "name": "ROMBOUTS Tine",
+     "nat": "BEL"
+    },
+    {
+     "bib": 30,
+     "ath": "tessa-zwaenepoel",
+     "name": "ZWAENEPOEL Tessa",
+     "nat": "BEL"
+    },
+    {
+     "bib": 31,
+     "ath": "sterre-hendrickx",
+     "name": "HENDRICKX Sterre",
+     "nat": "BEL"
+    },
+    {
+     "bib": 32,
+     "ath": "emily-de-cuyper",
+     "name": "DE CUYPER Emily",
+     "nat": "BEL"
+    },
+    {
+     "bib": 33,
+     "ath": "meadow-willems",
+     "name": "WILLEMS Meadow",
+     "nat": "NED"
+    },
+    {
+     "bib": 34,
+     "ath": "sanne-laurijssen",
+     "name": "LAURIJSSEN Sanne",
+     "nat": "BEL"
+    }
+   ]
+  },
+  "E11-ELI-H": {
+   "source": "https://www.superprestigecyclocross.be/storage/programs/file_participants/422/422.pdf?t=1796384489",
+   "fetched": "2026-12-05T20:21:58.837Z",
+   "start": [
+    {
+     "bib": 1,
+     "ath": "michael-vanthourenhout",
+     "name": "VANTHOURENHOUT Michael",
+     "nat": "BEL"
+    },
+    {
+     "bib": 2,
+     "ath": "felipe-orts-lloret",
+     "name": "ORTS LLORET Felipe",
+     "nat": "ESP"
+    },
+    {
+     "bib": 3,
+     "ath": "joran-wyseure",
+     "name": "WYSEURE Joran",
+     "nat": "BEL"
+    },
+    {
+     "bib": 4,
+     "ath": "gerben-kuypers",
+     "name": "KUYPERS Gerben",
+     "nat": "BEL"
+    },
+    {
+     "bib": 5,
+     "ath": "mees-hendrikx",
+     "name": "HENDRIKX Mees",
+     "nat": "NED"
+    },
+    {
+     "bib": 6,
+     "ath": "kevin-kuhn",
+     "name": "KUHN Kevin",
+     "nat": "SUI"
+    },
+    {
+     "bib": 7,
+     "ath": "laurens-sweeck",
+     "name": "SWEECK Laurens",
+     "nat": "BEL"
+    },
+    {
+     "bib": 8,
+     "ath": "yordi-corsus",
+     "name": "CORSUS Yordi",
+     "nat": "BEL"
+    },
+    {
+     "bib": 9,
+     "ath": "toon-vandebosch",
+     "name": "VANDEBOSCH Toon",
+     "nat": "BEL"
+    },
+    {
+     "bib": 10,
+     "ath": "guus-van-den-eijnden",
+     "name": "VAN DEN EIJNDEN Guus",
+     "nat": "NED"
+    },
+    {
+     "bib": 11,
+     "ath": "kenay-de-moyer",
+     "name": "DE MOYER Kenay",
+     "nat": "BEL"
+    },
+    {
+     "bib": 12,
+     "ath": "david-risberg",
+     "name": "RISBERG David",
+     "nat": "SWE"
+    },
+    {
+     "bib": 13,
+     "ath": "clement-horny",
+     "name": "HORNY Clement",
+     "nat": "BEL"
+    },
+    {
+     "bib": 14,
+     "ath": "sil-de-brauwere",
+     "name": "DE BRAUWERE Sil",
+     "nat": "BEL"
+    },
+    {
+     "bib": 15,
+     "ath": "anton-ferdinande",
+     "name": "FERDINANDE Anton",
+     "nat": "BEL"
+    },
+    {
+     "bib": 16,
+     "ath": "kay-de-bruyckere",
+     "name": "DE BRUYCKERE Kay",
+     "nat": "BEL"
+    },
+    {
+     "bib": 17,
+     "ath": "dean-harvey",
+     "name": "HARVEY Dean",
+     "nat": "IRL"
+    },
+    {
+     "bib": 18,
+     "ath": "naud-de-clercq",
+     "name": "DE CLERCQ Naud",
+     "nat": "BEL"
+    },
+    {
+     "bib": 19,
+     "ath": "miel-storms",
+     "name": "STORMS Miel",
+     "nat": "NED"
+    },
+    {
+     "bib": 20,
+     "ath": "ugo-ananie",
+     "name": "ANANIE Ugo",
+     "nat": "FRA"
+    },
+    {
+     "bib": 21,
+     "ath": "lars-corsus",
+     "name": "CORSUS Lars",
+     "nat": "BEL"
+    },
+    {
+     "bib": 22,
+     "ath": "nick-klijn",
+     "name": "KLIJN Nick",
+     "nat": "NED"
+    },
+    {
+     "bib": 23,
+     "ath": "gust-depraetere",
+     "name": "DEPRAETERE Gust",
+     "nat": "BEL"
+    },
+    {
+     "bib": 24,
+     "ath": "matisse-arys",
+     "name": "ARYS Matisse",
+     "nat": "BEL"
+    },
+    {
+     "bib": 25,
+     "ath": "arthur-soontjens",
+     "name": "SOONTJENS Arthur",
+     "nat": "BEL"
+    },
+    {
+     "bib": 26,
+     "ath": "tetsuki-kaji",
+     "name": "KAJI Tetsuki",
+     "nat": "JPN"
+    },
+    {
+     "bib": 27,
+     "ath": "francois-jacoby",
+     "name": "JACOBY François",
+     "nat": "BEL"
+    },
+    {
+     "bib": 28,
+     "ath": "wies-nuyens",
+     "name": "NUYENS Wies",
+     "nat": "BEL"
+    },
+    {
+     "bib": 29,
+     "ath": "gianni-vermeersch",
+     "name": "VERMEERSCH Gianni",
+     "nat": "BEL"
+    },
+    {
+     "bib": 30,
+     "ath": "ryan-laenen",
+     "name": "LAENEN Ryan",
+     "nat": "BEL"
+    },
+    {
+     "bib": 31,
+     "ath": "toon-heirbaut",
+     "name": "HEIRBAUT Toon",
+     "nat": "BEL"
+    },
+    {
+     "bib": 32,
+     "ath": "keano-geens",
+     "name": "GEENS Keano",
+     "nat": "BEL"
+    },
+    {
+     "bib": 33,
+     "ath": "loic-vanlaere",
+     "name": "VANLAERE Loïc",
+     "nat": "BEL"
+    },
+    {
+     "bib": 34,
+     "ath": "gabin-gauthier",
+     "name": "GAUTHIER Gabin",
+     "nat": "FRA"
+    },
+    {
+     "bib": 35,
+     "ath": "nick-wisse",
+     "name": "WISSE Nick",
+     "nat": "NED"
+    },
+    {
+     "bib": 36,
+     "ath": "lorenzo-marasco",
+     "name": "MARASCO Lorenzo",
+     "nat": "FRA"
+    },
+    {
+     "bib": 37,
+     "ath": "yelle-leaerts",
+     "name": "LEAERTS Yelle",
+     "nat": "BEL"
+    },
+    {
+     "bib": 38,
+     "ath": "mathis-richez",
+     "name": "RICHEZ Mathis",
+     "nat": "BEL"
+    },
+    {
+     "bib": 39,
+     "ath": "dima-roels",
+     "name": "ROELS Dima",
+     "nat": "BEL"
+    },
+    {
+     "bib": 40,
+     "ath": "ieben-jacobs",
+     "name": "JACOBS Ieben",
+     "nat": "BEL"
+    },
+    {
+     "bib": 41,
+     "ath": "jorit-goovaerts",
+     "name": "GOOVAERTS Jorit",
+     "nat": "BEL"
+    },
+    {
+     "bib": 42,
+     "ath": "milan-lenaers",
+     "name": "LENAERS Milan",
+     "nat": "BEL"
+    },
+    {
+     "bib": 43,
+     "ath": "auxence-buntinx",
+     "name": "BUNTINX Auxence",
+     "nat": "BEL"
+    }
+   ]
   }
  }
 }

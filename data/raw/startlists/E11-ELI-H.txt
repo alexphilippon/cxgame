@@ -1,0 +1,47 @@
+                                      RUDDERVOORDE
+                              STARTLIST MEN ELITE 06/12/2026
+Nr   Naam                       UCI ID      Nat    Club                                          UCI Rank
+ 1   VANTHOURENHOUT Michael   10007155651   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT           4
+ 2   ORTS LLORET Felipe       10009004715   ESP    EUSKALTEL - EUSKADI                               6
+ 3   WYSEURE Joran            10064921777   BEL    CRELAN-CORENDON                                   7
+ 4   KUYPERS Gerben           10016322757   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT           9
+ 5   HENDRIKX Mees            10016519484   NED    TEAM BOMBA JOIN                                  11
+ 6   KUHN Kevin               10009746763   SUI    HEIZOMAT - CUBE                                  12
+ 7   SWEECK Laurens           10006912646   BEL    CRELAN-CORENDON                                  17
+ 8   CORSUS Yordi             10065119518   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT          19
+ 9   VANDEBOSCH Toon          10010943604   BEL    CRELAN-CORENDON                                  24
+10   VAN DEN EIJNDEN Guus     10022787405   NED    SEVEN RACING                                     48
+11   DE MOYER Kenay           10065066065   BEL    ATOM6-CYCLEUR DE LUXE-AUTOSTROO CONT. TEAM       69
+12   RISBERG David            10022265019   SWE    FALU CK                                          74
+13   HORNY Clement            10016419858   BEL    BH-WALLONIE MTB TEAM                             76
+14   DE BRAUWERE Sil          10090915050   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT          88
+15   FERDINANDE Anton         10016322656   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT         104
+16   DE BRUYCKERE Kay         10065053638   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT         106
+17   HARVEY Dean              10016653264    IRL   INDIVIDUEEL                                     131
+18   DE CLERCQ Naud           10065193074   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT         141
+19   STORMS Miel              10023391532   NED    TWC DE KEMPEN                                   186
+20   ANANIE Ugo               10069167953   FRA    VCU SCHWENHEIM                                  247
+21   CORSUS Lars              10065225208   BEL    STARBIKES - RIDLEY CT                           265
+22   KLIJN Nick               10023070422   NED                                                    341
+23   DEPRAETERE Gust          10084695330   BEL    THE LEAD OUT CYCLING ACADEMY                    391
+24   ARYS Matisse             10065138211   BEL    KVC NOORDZEEMEEUW                               392
+25   SOONTJENS Arthur         10065033935   BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT     396
+26   KAJI Tetsuki             10011058889   JPN    OLANDA BASE/WATERSLEY                           404
+27   JACOBY François          10138094941   BEL    BRUSSELS BIG BRACKETS                           430
+28   NUYENS Wies              10065092640   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT         433
+29   VERMEERSCH Gianni        10006656204   BEL    RED BULL - BORA - HANSGROHE                     502
+30   LAENEN Ryan              10065187115   BEL    FIETSSERVICE-MONDRAKER TEAM                     548
+31   HEIRBAUT Toon            10065094256   BEL    DCR CYCLING TEAM                                549
+32   GEENS Keano              10065201057   BEL    WOUTIM CYCLING TEAM                             567
+33   VANLAERE Loïc            10065197421   BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT         595
+34   GAUTHIER Gabin           10067127216   FRA    C'CHARTRES CYCLISME                             626
+35   WISSE Nick               10023195209   NED    JEGG - SKILL - DJR                              638
+36   MARASCO Lorenzo          10023530059   FRA    SEBMOTOBIKES CX TEAM                            672
+37   LEAERTS Yelle            10009347346   BEL    VAN MOSSEL HEIST CYCLING TEAM
+38   RICHEZ Mathis            10140454768   BEL    PIERRE & SOL - OG CYCLES
+39   ROELS Dima               10105306921   BEL    WIELERCLUB "ONDER - ONS PARIKE" VZW
+40   JACOBS Ieben             10065160035   BEL    VP CONSULTING CYCLING TEAM
+41   GOOVAERTS Jorit          10065198330   BEL    WOUTIM CYCLING TEAM
+42   LENAERS Milan            10065058890   BEL    VZW WP DE MOLENSPURTERS MEULEBEKE
+43   BUNTINX Auxence          10010975936   BEL    ENTENTE CYCLISTE DE WALLONIE
+

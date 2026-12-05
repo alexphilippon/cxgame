@@ -1,0 +1,38 @@
+                                          RUDDERVOORDE
+                                STARTLIST WOMEN ELITE 06/12/2026
+Nr   Naam                           UCI ID      Nat   Club                                      UCI Rank
+1    NORBERT RIBEROLLE Marion     10026268388   BEL   CRELAN-CORENDON                              17
+2    FOUQUENET Amandine           10066772861   FRA   PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT      3
+3    BAKKER Manon                 10009521643   NED VELOSPORT VELUWE                               4
+4    VAN ALPHEN Aniek             10015541303   NED 777TV CX TEAM                                  5
+5    VAN DER HEIJDEN Inge         10010592885   NED CRELAN-CORENDON                                8
+6    SCHREIBER Marie              10034998489   LUX   TEAM SD WORX PROTIME                         9
+7    BETSEMA Denise               10007654694   NED DE CEUSTER BOUWKRANEN                          12
+8    BROUWERS Julie               10065009885   BEL   CHARLES LIÉGEOIS CX TEAM                     16
+9    CLAUZEL Hélène               10009876806   FRA   SEVEN RACING                                 21
+10   GARIBOLDI Rebecca            10009420704   ITA   DE CEUSTER BOUWKRANEN                        23
+11   CRABBÉ Kiona                 10064929760   BEL   OP KOP CYCLING TEAM                          62
+12   CLAUZEL Perrine              10007703194   FRA   SEBMOTOBIKES CX TEAM                         69
+13   PEETERS Zita                 10065229450   BEL   DE CEUSTER BOUWKRANEN                        95
+14   MOS Anniek                   10085934203   NED KDM-PACK CYCLING TEAM                         133
+15   MOES Noï                     10023186418   NED WV SCHIJNDEL                                  147
+16   GEUENS Liese                 10065219144   BEL   FIETSSERVICE-MONDRAKER TEAM                 150
+17   DETILLEUX Emeline            10011015746   BEL   SCOTT CREUSE OXYGÈNE GUÉRET                 152
+18   DEFOUR Lara                  10015518364   BEL   CYCLING TEAM JADE - LDL                     155
+19   VAN DE STEENE Kim            10007952566   BEL   Individueel                                 217
+20   MAES Lisa                    10125216674   BEL   DE CEUSTER-ACROG                            243
+21   DELCOMMUNE Juline            10078333140   BEL   TEAM WILINK BRUSSELS CYCLING                252
+22   HOEFMANS Pem                 10023153375   NED WV BREDA                                      294
+23   SONNEMANS Sara               10023188943   NED WV SCHIJNDEL                                  307
+24   COPPENS Nette                10065082132   BEL   DE CEUSTER-ACROG                            450
+25   PORLIER Roxanne              10075966138   FRA   U.V.C.A. TROYES                             464
+26   DOBBELAERE Jana              10010618349   BEL   Individueel                                 658
+27   POLFLIET Alana               10115279834   BEL   NEVER GIVE UP BY JOLIEN VERSCHUEREN         795
+28   BAS Selena                   10023192478   NED ACROG-TORMANS                                 797
+29   ROMBOUTS Tine                10014850983   BEL   Individueel
+30   ZWAENEPOEL Tessa             10064952594   BEL   KASSEIEN FIETS HUIS CT
+31   HENDRICKX Sterre             10098968979   BEL   FOCA - DYNAPLUS PRO CYCLING TEAM
+32   DE CUYPER Emily              10098755983   BEL   SUPER HELP - EVIL EYE
+33   WILLEMS Meadow               10079467232   NED WV BREDA
+34   LAURIJSSEN Sanne             10084938941   BEL   CRELAN-CORENDON                             499
+
