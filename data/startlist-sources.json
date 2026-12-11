@@ -52,5 +52,13 @@
     "wc": true
   },
   "E11-ELI-F": "https://www.superprestigecyclocross.be/storage/programs/file_participants/421/421.pdf?t=1796384489",
-  "E11-ELI-H": "https://www.superprestigecyclocross.be/storage/programs/file_participants/422/422.pdf?t=1796384489"
+  "E11-ELI-H": "https://www.superprestigecyclocross.be/storage/programs/file_participants/422/422.pdf?t=1796384489",
+  "E12-ELI-F": {
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/588/588.pdf?t=1796726018",
+    "wc": true
+  },
+  "E12-ELI-H": {
+    "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/610/610.pdf?t=1796726018",
+    "wc": true
+  }
 }
