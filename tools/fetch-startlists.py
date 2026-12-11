@@ -50,7 +50,7 @@ def parse_wc(text):
             l = l.strip()
             while True:
                 l2 = re.sub(r'^(\d{1,3})\b\s*', lambda mm: (toks.append(mm.group(1)), '')[1], l)
-                l2 = re.sub(r'^(?:WCh|NCh|CCh|WCL|S-|\*)\s*', '', l2)
+                l2 = re.sub(r'^(?:WCh|NCh|CCh|WCL|S-|N|\*)(?=\s|$)\s*', '', l2)
                 if l2 == l: break
                 l = l2
             if l: name = l; break
