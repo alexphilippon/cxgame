@@ -7178,6 +7178,384 @@
      "nat": "BEL"
     }
    ]
+  },
+  "E12-ELI-F": {
+   "source": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/588/588.pdf?t=1796726018",
+   "fetched": "2026-12-11T13:22:56.496Z",
+   "start": [
+    {
+     "bib": 1,
+     "ath": "lucinda-brand",
+     "name": "BRAND Lucinda",
+     "nat": "NED"
+    },
+    {
+     "bib": 2,
+     "ath": "ceylin-alvarado",
+     "name": "ALVARADO Ceylin",
+     "nat": "NED"
+    },
+    {
+     "bib": 3,
+     "ath": "manon-bakker",
+     "name": "BAKKER Manon",
+     "nat": "NED"
+    },
+    {
+     "bib": 4,
+     "ath": "leonie-bentveld",
+     "name": "BENTVELD Leonie",
+     "nat": "NED"
+    },
+    {
+     "bib": 5,
+     "ath": "denise-betsema",
+     "name": "BETSEMA Denise",
+     "nat": "NED"
+    },
+    {
+     "bib": 6,
+     "ath": "shirin-van-anrooij",
+     "name": "VAN ANROOIJ Shirin",
+     "nat": "NED"
+    },
+    {
+     "bib": 7,
+     "ath": "annemarie-worst",
+     "name": "WORST Annemarie",
+     "nat": "NED"
+    },
+    {
+     "bib": 8,
+     "ath": "fem-van-empel",
+     "name": "VAN EMPEL Fem",
+     "nat": "NED"
+    },
+    {
+     "bib": 9,
+     "ath": "anniek-mos",
+     "name": "MOS Anniek",
+     "nat": "NED"
+    },
+    {
+     "bib": 10,
+     "ath": "n",
+     "name": "N",
+     "nat": "NED"
+    },
+    {
+     "bib": 11,
+     "ath": "amandine-fouquenet",
+     "name": "FOUQUENET Amandine",
+     "nat": "FRA"
+    },
+    {
+     "bib": 12,
+     "ath": "adele-hurteloup",
+     "name": "HURTELOUP Adèle",
+     "nat": "FRA"
+    },
+    {
+     "bib": 13,
+     "ath": "sidney-mcgill",
+     "name": "MCGILL Sidney",
+     "nat": "CAN"
+    },
+    {
+     "bib": 14,
+     "ath": "amelia-shea",
+     "name": "SHEA Amelia",
+     "nat": "USA"
+    },
+    {
+     "bib": 15,
+     "ath": "jorja-bond",
+     "name": "BOND Jorja",
+     "nat": "USA"
+    },
+    {
+     "bib": 16,
+     "ath": "zoe-backstedt",
+     "name": "BACKSTEDT Zoe",
+     "nat": "GBR"
+    },
+    {
+     "bib": 17,
+     "ath": "xan-crees",
+     "name": "CREES Xan",
+     "nat": "GBR"
+    },
+    {
+     "bib": 18,
+     "ath": "anna-flynn",
+     "name": "FLYNN Anna",
+     "nat": "GBR"
+    },
+    {
+     "bib": 19,
+     "ath": "anna-kay",
+     "name": "KAY Anna",
+     "nat": "GBR"
+    },
+    {
+     "bib": 20,
+     "ath": "grace-inglis",
+     "name": "INGLIS Grace",
+     "nat": "GBR"
+    },
+    {
+     "bib": 21,
+     "ath": "hope-inglis",
+     "name": "INGLIS Hope",
+     "nat": "GBR"
+    },
+    {
+     "bib": 22,
+     "ath": "kristyna-zemanova",
+     "name": "ZEMANOVÁ Kristýna",
+     "nat": "CZE"
+    },
+    {
+     "bib": 23,
+     "ath": "julie-brouwers",
+     "name": "BROUWERS Julie",
+     "nat": "BEL"
+    },
+    {
+     "bib": 24,
+     "ath": "sara-casasola",
+     "name": "CASASOLA Sara",
+     "nat": "ITA"
+    },
+    {
+     "bib": 25,
+     "ath": "lucia-bramati",
+     "name": "BRAMATI Lucia",
+     "nat": "ITA"
+    },
+    {
+     "bib": 26,
+     "ath": "rebecca-gariboldi",
+     "name": "GARIBOLDI Rebecca",
+     "nat": "ITA"
+    },
+    {
+     "bib": 27,
+     "ath": "freya-whiteside",
+     "name": "WHITESIDE Freya",
+     "nat": "IRL"
+    },
+    {
+     "bib": 28,
+     "ath": "esther-wong",
+     "name": "WONG Esther",
+     "nat": "IRL"
+    },
+    {
+     "bib": 29,
+     "ath": "elena-wallace",
+     "name": "WALLACE Elena",
+     "nat": "IRL"
+    },
+    {
+     "bib": 30,
+     "ath": "roisin-lally",
+     "name": "LALLY Roisin",
+     "nat": "IRL"
+    }
+   ]
+  },
+  "E12-ELI-H": {
+   "source": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/610/610.pdf?t=1796726018",
+   "fetched": "2026-12-11T13:22:57.876Z",
+   "start": [
+    {
+     "bib": 2,
+     "ath": "tibor-del-grosso",
+     "name": "DEL GROSSO Tibor",
+     "nat": "NED"
+    },
+    {
+     "bib": 3,
+     "ath": "joris-nieuwenhuis",
+     "name": "NIEUWENHUIS Joris",
+     "nat": "NED"
+    },
+    {
+     "bib": 4,
+     "ath": "mees-hendrikx",
+     "name": "HENDRIKX Mees",
+     "nat": "NED"
+    },
+    {
+     "bib": 5,
+     "ath": "ryan-kamp",
+     "name": "KAMP Ryan",
+     "nat": "NED"
+    },
+    {
+     "bib": 6,
+     "ath": "david-haverdings",
+     "name": "HAVERDINGS David",
+     "nat": "NED"
+    },
+    {
+     "bib": 7,
+     "ath": "danny-van-lierop",
+     "name": "VAN LIEROP Danny",
+     "nat": "NED"
+    },
+    {
+     "bib": 8,
+     "ath": "miel-storms",
+     "name": "STORMS Miel",
+     "nat": "NED"
+    },
+    {
+     "bib": 9,
+     "ath": "michael-vanthourenhout",
+     "name": "VANTHOURENHOUT Michael",
+     "nat": "BEL"
+    },
+    {
+     "bib": 10,
+     "ath": "joran-wyseure",
+     "name": "WYSEURE Joran",
+     "nat": "BEL"
+    },
+    {
+     "bib": 11,
+     "ath": "gerben-kuypers",
+     "name": "KUYPERS Gerben",
+     "nat": "BEL"
+    },
+    {
+     "bib": 12,
+     "ath": "jente-michels",
+     "name": "MICHELS Jente",
+     "nat": "BEL"
+    },
+    {
+     "bib": 13,
+     "ath": "emiel-verstrynge",
+     "name": "VERSTRYNGE Emiel",
+     "nat": "BEL"
+    },
+    {
+     "bib": 14,
+     "ath": "witse-meeussen",
+     "name": "MEEUSSEN Witse",
+     "nat": "BEL"
+    },
+    {
+     "bib": 15,
+     "ath": "laurens-sweeck",
+     "name": "SWEECK Laurens",
+     "nat": "BEL"
+    },
+    {
+     "bib": 16,
+     "ath": "viktor-vandenberghe",
+     "name": "VANDENBERGHE Viktor",
+     "nat": "BEL"
+    },
+    {
+     "bib": 17,
+     "ath": "wout-janssen",
+     "name": "JANSSEN Wout",
+     "nat": "BEL"
+    },
+    {
+     "bib": 18,
+     "ath": "victor-van-de-putte",
+     "name": "VAN DE PUTTE Victor",
+     "nat": "BEL"
+    },
+    {
+     "bib": 19,
+     "ath": "jarno-bellens",
+     "name": "BELLENS Jarno",
+     "nat": "BEL"
+    },
+    {
+     "bib": 20,
+     "ath": "ugo-ananie",
+     "name": "ANANIE Ugo",
+     "nat": "FRA"
+    },
+    {
+     "bib": 21,
+     "ath": "felipe-orts-lloret",
+     "name": "ORTS LLORET Felipe",
+     "nat": "ESP"
+    },
+    {
+     "bib": 22,
+     "ath": "kevin-kuhn",
+     "name": "KUHN Kevin",
+     "nat": "SUI"
+    },
+    {
+     "bib": 23,
+     "ath": "stefano-viezzi",
+     "name": "VIEZZI Stefano",
+     "nat": "ITA"
+    },
+    {
+     "bib": 24,
+     "ath": "cameron-mason",
+     "name": "MASON Cameron",
+     "nat": "GBR"
+    },
+    {
+     "bib": 25,
+     "ath": "thomas-mein",
+     "name": "MEIN Thomas",
+     "nat": "GBR"
+    },
+    {
+     "bib": 26,
+     "ath": "luke-gibson",
+     "name": "GIBSON Luke",
+     "nat": "GBR"
+    },
+    {
+     "bib": 27,
+     "ath": "ben-frederick",
+     "name": "FREDERICK Ben",
+     "nat": "USA"
+    },
+    {
+     "bib": 28,
+     "ath": "carden-king",
+     "name": "KING Carden",
+     "nat": "USA"
+    },
+    {
+     "bib": 29,
+     "ath": "frederick-junge",
+     "name": "JUNGE Frederick",
+     "nat": "USA"
+    },
+    {
+     "bib": 30,
+     "ath": "david-risberg",
+     "name": "RISBERG David",
+     "nat": "SWE"
+    },
+    {
+     "bib": 31,
+     "ath": "bailey-groenendaal",
+     "name": "GROENENDAAL Bailey",
+     "nat": "DEN"
+    },
+    {
+     "bib": 32,
+     "ath": "dean-harvey",
+     "name": "HARVEY Dean",
+     "nat": "IRL"
+    }
+   ]
   }
  }
 }
