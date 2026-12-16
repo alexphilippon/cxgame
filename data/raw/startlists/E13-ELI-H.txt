@@ -1,0 +1,82 @@
+                             ZILVERMEERCROSS MOL 17/12/2026
+                                   STARTLIST MEN ELITE
+Nr   Naam                       UCI ID       Nat    Team                                            UCI Rank
+1    VANDEPUTTE Niels        10016327609     BEL    ALPECIN-PREMIER TECH                                3
+2    ORTS LLORET Felipe      10009004715     ESP    EUSKALTEL - EUSKADI                                 6
+3    WYSEURE Joran           10064921777     BEL    CRELAN-CORENDON                                     7
+4    HENDRIKX Mees           10016519484     NED    TEAM BOMBA JOIN                                    12
+5    SPARFEL Aubin           10066500958     FRA    DECATHLON CMA CGM DEVELOPMENT TEAM                 15
+6    KAMP Ryan               10023356166     NED    TEAM BOMBA JOIN                                    17
+7    SWEECK Laurens          10006912646     BEL    CRELAN-CORENDON                                    22
+8    CLARK Tyler             10023498232     CAN    CALEDON HILLS CYCLING ARMADA                       25
+9    VANDEBOSCH Toon         10010943604     BEL    CRELAN-CORENDON                                    28
+10   HAVERDINGS David        10049010545     NED    ALPECIN-PREMIER TECH DEVELOPMENT TEAM              29
+11   VAN DEN EIJNDEN Guus    10022787405     NED    SEVEN RACING                                       46
+12   LEJEUNE Giel            10065224905     BEL    D.O.S. VZW                                         50
+13   STROHMEYER Andrew       10071735019     USA    COMPETITIVE EDGE RACING                            55
+14   JANSSEN Wout            10064972095     BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT        57
+15   SOLEN Keije             10023246739     NED    LOTTO - GROUPE WANTY                               68
+16   HORNY Clement           10016419858     BEL    BH-WALLONIE MTB TEAM                               70
+17   DE BRAUWERE Sil         10090915050     BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT            83
+18   DE BRUYCKERE Kay        10065053638     BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT           100
+19   VASSAL Théophile        10086162858     FRA    DECATHLON CMA CGM                                 107
+20   KUSCHLA Silas           10036400848     GER    HARVESTEHUDER RSV V. 1909                         111
+21   BRUYERE JOUMARD Soren   10067289385     FRA    CRELAN-CORENDON                                   126
+22   DE CLERCQ Naud          10065193074     BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT           136
+23   KING Carden             10065999083     USA    TRIPLE CROWN WORKSHOP                             162
+24   BAERS Arne              10064979472     BEL    BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS     175
+25   GREIJUS Paul            10022628666     SWE    BAUHAUS CYCLING TEAM                              182
+26   LUKŠAS Dovydas          10036592525     LTU    COLIBRI CYCLING                                   183
+27   VAN GRIEKEN Stan        10065097488     BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT       234
+28   EKMAN Vilmer            10022659988     SWE    LUCKY SPORT CYCLING TEAM                          243
+29   REMIJN Senna            10023072341     NED    ALPECIN-PREMIER TECH                              247
+30   SCHIAVO Leonardo        10032772947      ITA   A.S.D. G.C. MONTEGRAPPA                           283
+31   BOSSAERTS Senn          10065148719     BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT       302
+32   MEYLENDER Rick          10035006775     LUX    UC DIPPACH                                        337
+33   KLIJN Nick              10023070422     NED                                                      341
+34   SPRANGERS Bram          10065106784     BEL    ATAR - VAN GORP PROJECTS CT                       344
+35   MAES Fabian             10065152961     BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT       349
+36   DEPRAETERE Gust         10084695330     BEL    THE LEAD OUT CYCLING ACADEMY                      384
+37   SOONTJENS Arthur        10065033935     BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT       388
+38   KAJI Tetsuki            10011058889     JPN    OLANDA BASE/WATERSLEY                             397
+39   JACOBY François         10138094941     BEL    BRUSSELS BIG BRACKETS                             425
+40   DAELMANS Lars           10119457908     BEL    PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT           432
+41   JANOUT Jan              10093188587     CZE    LYKO KLUB PRACHATICE                              447
+42   VAN LOOY Stan           10110031225     BEL    LRG-CYCLING TEAM                                  450
+43   HERMANS Quinten         10007945189     BEL    PINARELLO-Q36.5 PRO CYCLING TEAM                  505
+44   VANHOUDT Yoren          10065141039     BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT       546
+45   GEENS Keano             10065201057     BEL    WOUTIM CYCLING TEAM                               558
+46   GEVAERT Miles           10065066671     BEL    TOMABEL-INOFEC CYCLINGTEAM                        561
+47   UYTDEWILLIGEN Ingmar    10008892052     BEL    VP CONSULTING CYCLING TEAM                        584
+48   WISSE Nick              10023195209     NED    JEGG - SKILL - DJR                                629
+49   DE VOS Mees             10023304838     NED    JEGG - SKILL - DJR                                678
+50   JANSSENS Arthur         10065223588     BEL    CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT       688
+51   MEEUSEN Lennert         10065190953     BEL    LRG-CYCLING TEAM
+52   LEZARD William          10127163445     GBR    MAGSPEED RACING
+53   GEERTS Len              10077916848     BEL    WAC - PART OF MERCI POUPOU ACADEMY
+
+                                           Pagina 1 van 2
+                            ZILVERMEERCROSS MOL 17/12/2026
+                                  STARTLIST MEN ELITE
+Nr   Naam                      UCI ID       Nat   Team                                          UCI Rank
+54   LEAERTS Yelle          10009347346     BEL   VAN MOSSEL HEIST CYCLING TEAM
+55   BASSA Jelmer           10023442052     NED   RC JAN VAN ARCKEL
+56   DAELMANS Bengt         10066080020     BEL   CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT
+57   IVENS Vince            10112786328     BEL   SPORT EN MOEDIG GENK
+58   IORIO Manuel           10031750508     ITA   TEAM BOSCO DI ORSAGO
+59   SMITS Rune             10015530589     BEL   CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT
+60   DECKERS Toon           10072053705     BEL   VP CONSULTING CYCLING TEAM
+61   ROELS Dima             10105306921     BEL   WIELERCLUB "ONDER - ONS PARIKE" VZW
+62   MATTHEWS Pete          10064771732     GBR   TEAM HUP
+63   GOOVAERTS Jorit        10065198330     BEL   WOUTIM CYCLING TEAM
+64   LENAERS Milan          10065058890     BEL   VZW WP DE MOLENSPURTERS MEULEBEKE
+65   QUAEDVLIEG Lars        10013304744     NED   UNIVERSE CYCLING TEAM
+66   VANDER BRACHT Sjoerd   10071786448     BEL   CYCLOCROSS TEAM MJ WOOD
+67   WAUTELET Grégoire      10084296620     BEL   ENTENTE CYCLISTE DE WALLONIE
+68   LARDENOIT Lennert      10155206549     BEL   DVZ-CYCLING
+
+
+
+
+                                          Pagina 2 van 2
+

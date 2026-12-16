@@ -1,0 +1,47 @@
+                             ZILVERMEERCROSS MOL 17/12/2026
+                                  STARTLIST WOMEN ELITE
+Nr   Naam                      UCI ID      Nat   Team                                      UCI Rank
+1    VAN DER HEIJDEN Inge    10010592885   NED   CRELAN-CORENDON                              8
+2    BENTVELD Leonie         10023336564   NED   PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT      10
+3    BROUWERS Julie          10065009885   BEL   CHARLES LIÉGEOIS CX TEAM                     17
+4    CHLADOŇOVÁ Viktória     10067450346   SVK   TEAM VISMA | LEASE A BIKE                    24
+5    MULLER Amandine         10098058492   FRA   SPECIALIZED TMRW                             29
+6    HLADÍKOVÁ Kateřina      10047765309   CZE   BRILON RACING TEAM MB                        33
+7    MUSGRAVE Kaya           10072105942   USA   COMPETITIVE EDGE RACING                      43
+8    CUETO VEGA Sara         10008981271   ESP   UNICAJA - GIJON                              51
+9    CZECZINKAROVÁ Jana      10009338151   CZE   PRODOLI RACING TEAM                          58
+10   HURTELOUP Adèle         10068756412   FRA   OP KOP CYCLING TEAM                          60
+11   MOLENGRAAF Lauren       10023352126   NED   D.O.S. VZW                                   71
+12   BIALEK Antonina         10058801683   POL   WARSZAWSKI KLUB KOLARSKI                     89
+13   PEETERS Jinse           10011141442   BEL   DE CEUSTER BOUWKRANEN                       104
+14   SELS Loes               10002932111   BEL   CYCLINGTEAM VAN EYCK/ BELCO                 116
+15   STRÁNSKÁ Adéla          10084771617   CZE   BRILON RACING TEAM MB                       129
+16   GEUENS Liese            10065219144   BEL   FIETSSERVICE-MONDRAKER TEAM                 149
+17   DEFOUR Lara             10015518364   BEL   CYCLING TEAM JADE - LDL                     158
+18   FONTANA Beatrice        10029239622   ITA   TEAM BOSCO DI ORSAGO                        190
+19   SANTIN Gaia             10033060008   ITA   VELO CLUB SAN VENDEMIANO                    227
+20   CARRIO HERNANDEZ Luna   10129750820   ESP   UNICAJA - GIJON                             288
+21   SHIELDS Emily           10007730779   USA                                               293
+22   HOEFMANS Pem            10023153375   NED   WV BREDA                                    294
+23   SONNEMANS Sara          10023188943   NED   WV SCHIJNDEL                                307
+24   KELLY Siobhan           10008859720   CAN                                               313
+25   STEFFENHAGEN Diana      10015540592   GER   RSV SEEHEIM 1971 E.V.                       326
+26   BAELE Lotte             10075241567   BEL   FOCA - DYNAPLUS PRO CYCLING TEAM            345
+27   COPPENS Nette           10065082132   BEL   DE CEUSTER-ACROG                            443
+28   ULLSTRAND Ida           10107437786   SWE   CK HYMER                                    467
+29   LAURIJSSEN Sanne        10084938941   BEL   CRELAN-CORENDON                             491
+30   JOZKOWICZ Maja          10068768132   POL   ZIEMIA KOLARSKA DARŁOWO                     542
+31   CASASOLA Nadia          10031321583   ITA   VELO CLUB SAN VENDEMIANO                    543
+32   DOBBELAERE Jana         10010618349   BEL   Individueel                                 632
+33   MOEN Nynke              10150585612   NED   WV DE KANNIBAAL                             635
+34   LENFERINK Femke         10107712622   NED   WV SCHIJNDEL                                646
+35   REYNOLDS Alicia         10150398480   AUS   THE LEAD OUT CYCLING ACADEMY                685
+36   ROSSNER Larissa         10109635848   SUI   VC ESCHENBACH                               710
+37   POLFLIET Alana          10115279834   BEL   NEVER GIVE UP BY JOLIEN VERSCHUEREN         784
+38   BAS Selena              10023192478   NED   ACROG-TORMANS                               786
+39   ROMBOUTS Tine           10014850983   BEL   Individueel
+40   DE BRUYNE Meg           10009112526   BEL   SUPER HELP - EVIL EYE
+41   ZWAENEPOEL Tessa        10064952594   BEL   KASSEIEN FIETS HUIS CT
+42   VANDER SANDE Elise      10015602432   BEL   KEUKENS REDANT CYCLING TEAM
+43   DE CUYPER Emily         10098755983   BEL   SUPER HELP - EVIL EYE
+
