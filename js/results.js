@@ -40,8 +40,10 @@
 
   function resolver(athletes, unknown) {
     const byKey = {}; athletes.forEach((a) => { byKey[a.key] = a; });
+    // Une même personne écrite autrement selon les sources : clé de la source -> clé du coureur du jeu
+    const SAME = { 'alvarado ceylin': 'alvarado carmen ceylin del' };
     return (name) => {
-      const a = byKey[N.nameKey(name)];
+      const k = N.nameKey(name), a = byKey[k] || byKey[SAME[k]];
       if (a) return { id: a.id };
       unknown.push(name);
       return { id: N.slug(N.displayName(name)), name: N.displayName(name) }; // hors liste du jeu : identifiant stable créé depuis le nom
