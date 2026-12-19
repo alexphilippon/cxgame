@@ -331,3 +331,17 @@ console.log('Tous les tests passent.');
     console.log('Tirages distincts OK');
   }
 }
+
+/* Tirage stable (à partir de Glasgow) : un choix ou un DNS sur une course POSTÉRIEURE ne fait plus bouger le tirage */
+{
+  const g = require('../js/game.js'), rid = 'E12-ELI-H';
+  const meta = { [rid]: { start: Array.from({ length: 20 }, (_, i) => ({ bib: i + 1, ath: 'r' + i })) } };
+  const res = (later) => ({ [rid]: Array.from({ length: 20 }, (_, i) => (i === 19 ? { ath: 'r19', status: 'DNS' } : { ath: 'r' + i, rank: i + 1 })), 'E13-ELI-H': later });
+  const picks = (p13) => ({ p1: Object.assign({ [rid]: { a: 'r19' } }, p13 ? { 'E13-ELI-H': { a: p13 } } : {}) });
+  const base = g.autoDraws(res([]), meta, picks(null))[rid].p1.ath;
+  const withPick = g.autoDraws(res([{ ath: 'r3', rank: 1 }]), meta, picks('r3'))[rid].p1.ath;
+  const withDns = g.autoDraws(res([{ ath: 'r3', status: 'DNS' }]), meta, picks('r3'))[rid].p1.ath;
+  assert.strictEqual(withPick, base, 'choix postérieur : tirage inchangé');
+  assert.strictEqual(withDns, base, 'DNS postérieur : tirage inchangé');
+  console.log('Tirage stable OK');
+}

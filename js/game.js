@@ -113,6 +113,9 @@
   /** À partir de ce moment (lundi 16 nov. 2026, 0 h Paris), deux joueurs tirés au sort pour une même course ne reçoivent jamais le même coureur tant qu'il reste d'autres candidats. Avant, tirages indépendants. */
   const DISTINCT_FROM = Date.UTC(2026, 10, 15, 23, 0);
   const distinctOn = (race) => raceStart(race) >= DISTINCT_FROM;
+  /** À partir de Glasgow (dim. 13 déc. 2026), un tirage ne dépend plus que des courses DÉJÀ COURUES du desk : un choix ou un DNS survenu sur une course postérieure ne peut plus le faire changer. Avant, tous les choix du desk comptaient (tirages inchangés). */
+  const STABLE_FROM = Date.UTC(2026, 11, 12, 23, 0);
+  const stableBefore = (race) => (raceStart(race) >= STABLE_FROM ? raceStart(race) : 0);
   /** Tirage en évitant les coureurs déjà attribués dans cette course (si la règle s'applique et qu'il en reste d'autres). */
   function drawAvoiding(race, seed, cands, taken) {
     const free = distinctOn(race) ? cands.filter((id) => !taken.has(id)) : cands;
@@ -137,7 +140,7 @@
         const pk = (picksByPlayer[pid] || {})[raceId];
         if (!pk || !pk.a || pk.d || !isDNS(results, raceId, pk.a)) return;
         if (pk.b && !isDNS(results, raceId, pk.b)) return;
-        const burnt = usedInDesk(deskIdOf(raceId), race.gender, race.cat, picksByPlayer[pid], raceId, results);
+        const burnt = usedInDesk(deskIdOf(raceId), race.gender, race.cat, picksByPlayer[pid], raceId, results, stableBefore(race));
         const top = m.start.slice().sort((x, y) => x.bib - y.bib).slice(0, DRAW_TOP);
         const cands = top.map((x) => x.ath).filter((id) => id && !burnt.has(id) && !isDNS(results, raceId, id));
         const seed = `${raceId}|${pid}|${top.map((x) => x.ath || '?').join(',')}`;
@@ -167,7 +170,7 @@
         (distinctOn(race) ? (playerIds || []).slice().sort() : (playerIds || [])).forEach((pid) => {
           const pk = work[pid][race.id];
           if (pk && pk.a) return;
-          const burnt = usedInDesk(deskIdOf(race.id), race.gender, race.cat, work[pid], race.id, results);
+          const burnt = usedInDesk(deskIdOf(race.id), race.gender, race.cat, work[pid], race.id, results, stableBefore(race));
           const cands = top.map((x) => x.ath).filter((id) => id && !burnt.has(id));
           const seed = `${race.id}|${pid}|nopick|${top.map((x) => x.ath || '?').join(',')}`;
           let d = drawAvoiding(race, seed, cands, taken), redraw = null;
@@ -249,12 +252,13 @@
   /** Coureurs déjà « grillés » dans le desk (le Desk 3 inclut les Mondiaux), pour un genre et une catégorie de COURSE, hors la course `exceptRaceId`.
       Le titulaire reste grillé s'il est DNF ou DSQ. S'il est DNS (résultat connu), il est libéré et rejouable : seul compte celui qui a pris le départ
       (remplaçant, sinon tiré au sort). Une course annulée libère son coureur. */
-  function usedInDesk(deskId, gender, cat, picksOfPlayer, exceptRaceId, results) {
+  function usedInDesk(deskId, gender, cat, picksOfPlayer, exceptRaceId, results, beforeStart) {
     const used = new Set();
     const scope = deskScope(deskId);
     scope.forEach((s) => {
       sessionRaces(s).forEach((r) => {
         if (r.gender !== gender || r.cat !== cat || r.id === exceptRaceId || r.cancelled) return;
+        if (beforeStart && raceStart(r) >= beforeStart) return;   // tirage stable : seules comptent les courses déjà courues avant celle-ci
         const p = picksOfPlayer && picksOfPlayer[r.id];
         if (!p || !p.a) return;
         if (isDNS(results, r.id, p.a)) { const sub = substitute(p, results, r.id); if (sub) used.add(sub); return; }
