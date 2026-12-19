@@ -38,12 +38,14 @@
     return out;
   }
 
+  // Une même personne écrite autrement selon les sources : clé de la source -> clé du coureur du jeu
+  const SAME = { 'alvarado ceylin': 'alvarado carmen ceylin del', 'mille nielsen': 'foldager mille nielsen', 'blanka vas': 'blanka kata vas' };
+  const nk = (s) => { const k = N.nameKey(s); return SAME[k] || k; };
+
   function resolver(athletes, unknown) {
     const byKey = {}; athletes.forEach((a) => { byKey[a.key] = a; });
-    // Une même personne écrite autrement selon les sources : clé de la source -> clé du coureur du jeu
-    const SAME = { 'alvarado ceylin': 'alvarado carmen ceylin del' };
     return (name) => {
-      const k = N.nameKey(name), a = byKey[k] || byKey[SAME[k]];
+      const a = byKey[nk(name)];
       if (a) return { id: a.id };
       unknown.push(name);
       return { id: N.slug(N.displayName(name)), name: N.displayName(name) }; // hors liste du jeu : identifiant stable créé depuis le nom
@@ -56,8 +58,8 @@
     const rows = startRows(text, entry);
     if (!rows.length) throw new Error('Start list vide.');
     if (!entry && new Set(rows.map((r) => r.bib)).size !== rows.length) throw new Error('Dossards en double.');
-    if (new Set(rows.map((r) => N.nameKey(r.name))).size !== rows.length) throw new Error('Coureur en double dans la start list.');
-    const start = rows.slice().sort(entry ? (a, b) => N.nameKey(a.name).localeCompare(N.nameKey(b.name)) : (a, b) => a.bib - b.bib).map((r) => {
+    if (new Set(rows.map((r) => nk(r.name))).size !== rows.length) throw new Error('Coureur en double dans la start list.');
+    const start = rows.slice().sort(entry ? (a, b) => nk(a.name).localeCompare(nk(b.name)) : (a, b) => a.bib - b.bib).map((r) => {
       const x = resolve(r.name);
       return Object.assign({ bib: r.bib, ath: x.id, name: r.name }, r.nat ? { nat: r.nat } : {}, r.rank ? { rank: r.rank } : {}); // name = écriture de la source, pour rapprocher le classement
     });
@@ -74,7 +76,7 @@
     const unknown = [], warnings = [], resolve = resolver(athletes, unknown);
     const start = raw.start ? startRows(raw.start) : [];
     if (new Set(start.map((r) => r.bib)).size !== start.length) throw new Error('Dossards en double.');
-    const startByKey = {}; start.forEach((r) => { startByKey[N.nameKey(r.name)] = r; });
+    const startByKey = {}; start.forEach((r) => { startByKey[nk(r.name)] = r; });
     if (start.length && Object.keys(startByKey).length !== start.length) throw new Error('Coureur en double dans la start list.');
     if (!start.length) warnings.push('Pas de start list : les DNS ne peuvent pas être détectés.');
 
@@ -83,13 +85,13 @@
     const seen = new Set(), entries = [], dnsCandidates = [];
     let prev = 0;
     const base = (r) => {
-      const x = resolve(r.name), s = startByKey[N.nameKey(r.name)], o = { ath: x.id };
+      const x = resolve(r.name), s = startByKey[nk(r.name)], o = { ath: x.id };
       if (s) o.bib = s.bib; else if (start.length) warnings.push(`« ${r.name} » absent de la start list.`);
       if (x.name) o.name = x.name;
       return o;
     };
     rows.forEach((r) => {
-      const k = N.nameKey(r.name);
+      const k = nk(r.name);
       if (seen.has(k)) throw new Error(`« ${r.name} » apparaît deux fois.`);
       seen.add(k);
       if (r.status === 'DNS') { dnsCandidates.push({ name: r.name, bib: (startByKey[k] || {}).bib, why: 'DNS annoncé par la source' }); return; }
@@ -101,13 +103,13 @@
       const e = Object.assign({ ath: o.ath, rank: r.rank }, o); if (r.time) e.time = r.time;
       entries.push(e);
     });
-    start.forEach((s) => { if (!seen.has(N.nameKey(s.name))) dnsCandidates.push({ name: s.name, bib: s.bib, why: 'au départ, absent du classement : DNS ?' }); });
+    start.forEach((s) => { if (!seen.has(nk(s.name))) dnsCandidates.push({ name: s.name, bib: s.bib, why: 'au départ, absent du classement : DNS ?' }); });
 
-    const confirmed = new Set((raw.confirmedDns || []).map(N.nameKey));
-    const candKeys = new Set(dnsCandidates.map((c) => N.nameKey(c.name)));
-    (raw.confirmedDns || []).forEach((n) => { if (!candKeys.has(N.nameKey(n))) warnings.push(`DNS confirmé « ${n} » : pas dans les DNS possibles, ignoré.`); });
-    const pendingDns = dnsCandidates.filter((c) => !confirmed.has(N.nameKey(c.name)));
-    dnsCandidates.filter((c) => confirmed.has(N.nameKey(c.name))).forEach((c) => {
+    const confirmed = new Set((raw.confirmedDns || []).map(nk));
+    const candKeys = new Set(dnsCandidates.map((c) => nk(c.name)));
+    (raw.confirmedDns || []).forEach((n) => { if (!candKeys.has(nk(n))) warnings.push(`DNS confirmé « ${n} » : pas dans les DNS possibles, ignoré.`); });
+    const pendingDns = dnsCandidates.filter((c) => !confirmed.has(nk(c.name)));
+    dnsCandidates.filter((c) => confirmed.has(nk(c.name))).forEach((c) => {
       const x = resolve(c.name), o = { ath: x.id, status: 'DNS', confirmed: true };
       if (c.bib) o.bib = c.bib; if (x.name) o.name = x.name;
       entries.push(o);
