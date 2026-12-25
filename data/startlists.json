@@ -10370,6 +10370,990 @@
      "nat": "IRL"
     }
    ]
+  },
+  "E19-ELI-F": {
+   "source": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/570/570.pdf?t=1797933229",
+   "fetched": "2026-12-25T16:05:57.297Z",
+   "start": [
+    {
+     "bib": 1,
+     "ath": "lucinda-brand",
+     "name": "BRAND Lucinda",
+     "nat": "NED"
+    },
+    {
+     "bib": 2,
+     "ath": "ceylin-del-carmen-alvarado",
+     "name": "ALVARADO Ceylin",
+     "nat": "NED"
+    },
+    {
+     "bib": 3,
+     "ath": "manon-bakker",
+     "name": "BAKKER Manon",
+     "nat": "NED"
+    },
+    {
+     "bib": 4,
+     "ath": "inge-van-der-heijden",
+     "name": "VAN DER HEIJDEN Inge",
+     "nat": "NED"
+    },
+    {
+     "bib": 5,
+     "ath": "aniek-van-alphen",
+     "name": "VAN ALPHEN Aniek",
+     "nat": "NED"
+    },
+    {
+     "bib": 6,
+     "ath": "shirin-van-anrooij",
+     "name": "VAN ANROOIJ Shirin",
+     "nat": "NED"
+    },
+    {
+     "bib": 7,
+     "ath": "denise-betsema",
+     "name": "BETSEMA Denise",
+     "nat": "NED"
+    },
+    {
+     "bib": 8,
+     "ath": "annemarie-worst",
+     "name": "WORST Annemarie",
+     "nat": "NED"
+    },
+    {
+     "bib": 9,
+     "ath": "fem-van-empel",
+     "name": "VAN EMPEL Fem",
+     "nat": "NED"
+    },
+    {
+     "bib": 10,
+     "ath": "mae-cabaca",
+     "name": "CABACA Mae",
+     "nat": "NED"
+    },
+    {
+     "bib": 11,
+     "ath": "larissa-hartog",
+     "name": "HARTOG Larissa",
+     "nat": "NED"
+    },
+    {
+     "bib": 12,
+     "ath": "noi-moes",
+     "name": "MOES Noï",
+     "nat": "NED"
+    },
+    {
+     "bib": 13,
+     "ath": "anniek-mos",
+     "name": "MOS Anniek",
+     "nat": "NED"
+    },
+    {
+     "bib": 14,
+     "ath": "amandine-fouquenet",
+     "name": "FOUQUENET Amandine",
+     "nat": "FRA"
+    },
+    {
+     "bib": 15,
+     "ath": "helene-clauzel",
+     "name": "CLAUZEL Hélène",
+     "nat": "FRA"
+    },
+    {
+     "bib": 16,
+     "ath": "lison-desprez",
+     "name": "DESPREZ Lison",
+     "nat": "FRA"
+    },
+    {
+     "bib": 17,
+     "ath": "lauriane-duraffourg",
+     "name": "DURAFFOURG Lauriane",
+     "nat": "FRA"
+    },
+    {
+     "bib": 18,
+     "ath": "alexandra-valade",
+     "name": "VALADE Alexandra",
+     "nat": "FRA"
+    },
+    {
+     "bib": 19,
+     "ath": "adele-hurteloup",
+     "name": "HURTELOUP Adèle",
+     "nat": "FRA"
+    },
+    {
+     "bib": 20,
+     "ath": "sofia-rodriguez-revert",
+     "name": "RODRIGUEZ REVERT Sofia",
+     "nat": "ESP"
+    },
+    {
+     "bib": 21,
+     "ath": "lucia-gonzalez-blanco",
+     "name": "GONZALEZ BLANCO Lucia",
+     "nat": "ESP"
+    },
+    {
+     "bib": 22,
+     "ath": "sara-cueto-vega",
+     "name": "CUETO VEGA Sara",
+     "nat": "ESP"
+    },
+    {
+     "bib": 23,
+     "ath": "ana-lopez-burgos",
+     "name": "LOPEZ BURGOS Ana",
+     "nat": "ESP"
+    },
+    {
+     "bib": 24,
+     "ath": "maria-ivars-sirera",
+     "name": "IVARS SIRERA Maria",
+     "nat": "ESP"
+    },
+    {
+     "bib": 25,
+     "ath": "noa-vega-bilbao",
+     "name": "VEGA BILBAO Noa",
+     "nat": "ESP"
+    },
+    {
+     "bib": 26,
+     "ath": "uxue-galan-cortazar",
+     "name": "GALAN CORTAZAR Uxue",
+     "nat": "ESP"
+    },
+    {
+     "bib": 27,
+     "ath": "luna-carrio-hernandez",
+     "name": "CARRIO HERNANDEZ Luna",
+     "nat": "ESP"
+    },
+    {
+     "bib": 28,
+     "ath": "rebekka-estermann",
+     "name": "ESTERMANN Rebekka",
+     "nat": "SUI"
+    },
+    {
+     "bib": 29,
+     "ath": "lea-stern",
+     "name": "STERN Léa",
+     "nat": "SUI"
+    },
+    {
+     "bib": 30,
+     "ath": "siobhan-kelly",
+     "name": "KELLY Siobhan",
+     "nat": "CAN"
+    },
+    {
+     "bib": 31,
+     "ath": "alyssa-sarkisov",
+     "name": "SARKISOV Alyssa",
+     "nat": "USA"
+    },
+    {
+     "bib": 32,
+     "ath": "elizabeth-gunsalus",
+     "name": "GUNSALUS Elizabeth",
+     "nat": "USA"
+    },
+    {
+     "bib": 33,
+     "ath": "mia-aseltine",
+     "name": "ASELTINE Mia",
+     "nat": "USA"
+    },
+    {
+     "bib": 34,
+     "ath": "lidia-cusack",
+     "name": "CUSACK Lidia",
+     "nat": "USA"
+    },
+    {
+     "bib": 35,
+     "ath": "lauren-zoerner",
+     "name": "ZOERNER Lauren",
+     "nat": "USA"
+    },
+    {
+     "bib": 36,
+     "ath": "lyllie-sonnemann",
+     "name": "SONNEMANN Lyllie",
+     "nat": "USA"
+    },
+    {
+     "bib": 37,
+     "ath": "jorja-bond",
+     "name": "BOND Jorja",
+     "nat": "USA"
+    },
+    {
+     "bib": 38,
+     "ath": "anna-olesen",
+     "name": "OLESEN Anna",
+     "nat": "USA"
+    },
+    {
+     "bib": 39,
+     "ath": "zoe-backstedt",
+     "name": "BACKSTEDT Zoe",
+     "nat": "GBR"
+    },
+    {
+     "bib": 40,
+     "ath": "xan-crees",
+     "name": "CREES Xan",
+     "nat": "GBR"
+    },
+    {
+     "bib": 41,
+     "ath": "amy-perryman",
+     "name": "PERRYMAN Amy",
+     "nat": "GBR"
+    },
+    {
+     "bib": 42,
+     "ath": "kristyna-zemanova",
+     "name": "ZEMANOVÁ Kristýna",
+     "nat": "CZE"
+    },
+    {
+     "bib": 43,
+     "ath": "barbora-bukovska",
+     "name": "BUKOVSKÁ Barbora",
+     "nat": "CZE"
+    },
+    {
+     "bib": 44,
+     "ath": "jitka-cabelicka",
+     "name": "CÁBELICKÁ Jitka",
+     "nat": "CZE"
+    },
+    {
+     "bib": 45,
+     "ath": "layla-barthels",
+     "name": "BARTHELS Layla",
+     "nat": "LUX"
+    },
+    {
+     "bib": 46,
+     "ath": "maite-barthels",
+     "name": "BARTHELS Maïté",
+     "nat": "LUX"
+    },
+    {
+     "bib": 47,
+     "ath": "blanka-kata-vas",
+     "name": "VAS Blanka",
+     "nat": "HUN"
+    },
+    {
+     "bib": 48,
+     "ath": "regina-bruchner",
+     "name": "BRUCHNER Regina",
+     "nat": "HUN"
+    },
+    {
+     "bib": 49,
+     "ath": "alicia-reynolds",
+     "name": "REYNOLDS Alicia",
+     "nat": "AUS"
+    },
+    {
+     "bib": 50,
+     "ath": "julie-brouwers",
+     "name": "BROUWERS Julie",
+     "nat": "BEL"
+    },
+    {
+     "bib": 51,
+     "ath": "fleur-moors",
+     "name": "MOORS Fleur",
+     "nat": "BEL"
+    },
+    {
+     "bib": 52,
+     "ath": "sterre-vervloet",
+     "name": "VERVLOET Sterre",
+     "nat": "BEL"
+    },
+    {
+     "bib": 53,
+     "ath": "kiona-crabbe",
+     "name": "CRABBÉ Kiona",
+     "nat": "BEL"
+    },
+    {
+     "bib": 54,
+     "ath": "zita-peeters",
+     "name": "PEETERS Zita",
+     "nat": "BEL"
+    },
+    {
+     "bib": 55,
+     "ath": "jinse-peeters",
+     "name": "PEETERS Jinse",
+     "nat": "BEL"
+    },
+    {
+     "bib": 56,
+     "ath": "emeline-detilleux",
+     "name": "DETILLEUX Emeline",
+     "nat": "BEL"
+    },
+    {
+     "bib": 57,
+     "ath": "ilken-seynave",
+     "name": "SEYNAVE Ilken",
+     "nat": "BEL"
+    },
+    {
+     "bib": 58,
+     "ath": "xenna-de-bruyckere",
+     "name": "DE BRUYCKERE Xenna",
+     "nat": "BEL"
+    },
+    {
+     "bib": 59,
+     "ath": "lisa-maes",
+     "name": "MAES Lisa",
+     "nat": "BEL"
+    },
+    {
+     "bib": 60,
+     "ath": "kim-van-de-steene",
+     "name": "VAN DE STEENE Kim",
+     "nat": "BEL"
+    },
+    {
+     "bib": 61,
+     "ath": "jana-dobbelaere",
+     "name": "DOBBELAERE Jana",
+     "nat": "BEL"
+    },
+    {
+     "bib": 62,
+     "ath": "sara-casasola",
+     "name": "CASASOLA Sara",
+     "nat": "ITA"
+    },
+    {
+     "bib": 63,
+     "ath": "lucia-bramati",
+     "name": "BRAMATI Lucia",
+     "nat": "ITA"
+    },
+    {
+     "bib": 64,
+     "ath": "giorgia-pellizotti",
+     "name": "PELLIZOTTI Giorgia",
+     "nat": "ITA"
+    },
+    {
+     "bib": 65,
+     "ath": "carlotta-borello",
+     "name": "BORELLO Carlotta",
+     "nat": "ITA"
+    },
+    {
+     "bib": 66,
+     "ath": "elisa-ferri",
+     "name": "FERRI Elisa",
+     "nat": "ITA"
+    },
+    {
+     "bib": 67,
+     "ath": "nicole-azzetti",
+     "name": "AZZETTI Nicole",
+     "nat": "ITA"
+    },
+    {
+     "bib": 68,
+     "ath": "letizia-borghesi",
+     "name": "BORGHESI Letizia",
+     "nat": "ITA"
+    },
+    {
+     "bib": 69,
+     "ath": "nadja-heigl",
+     "name": "HEIGL Nadja",
+     "nat": "AUT"
+    },
+    {
+     "bib": 70,
+     "ath": "nora-fischer",
+     "name": "FISCHER Nora",
+     "nat": "AUT"
+    },
+    {
+     "bib": 71,
+     "ath": "viktoria-chladonova",
+     "name": "CHLADONOVÁ Viktória",
+     "nat": "SVK"
+    },
+    {
+     "bib": 72,
+     "ath": "dorota-vojtiskova",
+     "name": "VOJTÍŠKOVÁ Dorota",
+     "nat": "SVK"
+    },
+    {
+     "bib": 73,
+     "ath": "ida-ullstrand",
+     "name": "ULLSTRAND Ida",
+     "nat": "SWE"
+    }
+   ]
+  },
+  "E19-ELI-H": {
+   "source": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/615/615.pdf?t=1797933230",
+   "fetched": "2026-12-25T16:05:58.141Z",
+   "start": [
+    {
+     "bib": 1,
+     "ath": "mathieu-van-der-poel",
+     "name": "VAN DER POEL Mathieu",
+     "nat": "NED"
+    },
+    {
+     "bib": 2,
+     "ath": "tibor-del-grosso",
+     "name": "DEL GROSSO Tibor",
+     "nat": "NED"
+    },
+    {
+     "bib": 3,
+     "ath": "joris-nieuwenhuis",
+     "name": "NIEUWENHUIS Joris",
+     "nat": "NED"
+    },
+    {
+     "bib": 4,
+     "ath": "mees-hendrikx",
+     "name": "HENDRIKX Mees",
+     "nat": "NED"
+    },
+    {
+     "bib": 5,
+     "ath": "ryan-kamp",
+     "name": "KAMP Ryan",
+     "nat": "NED"
+    },
+    {
+     "bib": 6,
+     "ath": "danny-van-lierop",
+     "name": "VAN LIEROP Danny",
+     "nat": "NED"
+    },
+    {
+     "bib": 7,
+     "ath": "david-haverdings",
+     "name": "HAVERDINGS David",
+     "nat": "NED"
+    },
+    {
+     "bib": 8,
+     "ath": "remon-delnoije",
+     "name": "DELNOIJE Remon",
+     "nat": "NED"
+    },
+    {
+     "bib": 9,
+     "ath": "miel-storms",
+     "name": "STORMS Miel",
+     "nat": "NED"
+    },
+    {
+     "bib": 10,
+     "ath": "floris-haverdings",
+     "name": "HAVERDINGS Floris",
+     "nat": "NED"
+    },
+    {
+     "bib": 11,
+     "ath": "nick-klijn",
+     "name": "KLIJN Nick",
+     "nat": "NED"
+    },
+    {
+     "bib": 12,
+     "ath": "thibau-nys",
+     "name": "NYS Thibau",
+     "nat": "BEL"
+    },
+    {
+     "bib": 13,
+     "ath": "michael-vanthourenhout",
+     "name": "VANTHOURENHOUT Michael",
+     "nat": "BEL"
+    },
+    {
+     "bib": 14,
+     "ath": "joran-wyseure",
+     "name": "WYSEURE Joran",
+     "nat": "BEL"
+    },
+    {
+     "bib": 15,
+     "ath": "gerben-kuypers",
+     "name": "KUYPERS Gerben",
+     "nat": "BEL"
+    },
+    {
+     "bib": 16,
+     "ath": "jente-michels",
+     "name": "MICHELS Jente",
+     "nat": "BEL"
+    },
+    {
+     "bib": 17,
+     "ath": "witse-meeussen",
+     "name": "MEEUSSEN Witse",
+     "nat": "BEL"
+    },
+    {
+     "bib": 18,
+     "ath": "emiel-verstrynge",
+     "name": "VERSTRYNGE Emiel",
+     "nat": "BEL"
+    },
+    {
+     "bib": 19,
+     "ath": "toon-vandebosch",
+     "name": "VANDEBOSCH Toon",
+     "nat": "BEL"
+    },
+    {
+     "bib": 20,
+     "ath": "wout-van-aert",
+     "name": "VAN AERT Wout",
+     "nat": "BEL"
+    },
+    {
+     "bib": 21,
+     "ath": "viktor-vandenberghe",
+     "name": "VANDENBERGHE Viktor",
+     "nat": "BEL"
+    },
+    {
+     "bib": 22,
+     "ath": "wout-janssen",
+     "name": "JANSSEN Wout",
+     "nat": "BEL"
+    },
+    {
+     "bib": 23,
+     "ath": "sil-de-brauwere",
+     "name": "DE BRAUWERE Sil",
+     "nat": "BEL"
+    },
+    {
+     "bib": 24,
+     "ath": "jarno-bellens",
+     "name": "BELLENS Jarno",
+     "nat": "BEL"
+    },
+    {
+     "bib": 25,
+     "ath": "kay-de-bruyckere",
+     "name": "DE BRUYCKERE Kay",
+     "nat": "BEL"
+    },
+    {
+     "bib": 26,
+     "ath": "martin-groslambert",
+     "name": "GROSLAMBERT Martin",
+     "nat": "FRA"
+    },
+    {
+     "bib": 27,
+     "ath": "timothe-gabriel",
+     "name": "GABRIEL Timothé",
+     "nat": "FRA"
+    },
+    {
+     "bib": 28,
+     "ath": "remi-lelandais",
+     "name": "LELANDAIS Rémi",
+     "nat": "FRA"
+    },
+    {
+     "bib": 29,
+     "ath": "romain-debord",
+     "name": "DEBORD Romain",
+     "nat": "FRA"
+    },
+    {
+     "bib": 30,
+     "ath": "joris-delbove",
+     "name": "DELBOVE Joris",
+     "nat": "FRA"
+    },
+    {
+     "bib": 31,
+     "ath": "alexis-david",
+     "name": "DAVID Alexis",
+     "nat": "FRA"
+    },
+    {
+     "bib": 32,
+     "ath": "ugo-ananie",
+     "name": "ANANIE Ugo",
+     "nat": "FRA"
+    },
+    {
+     "bib": 33,
+     "ath": "lucas-dubau",
+     "name": "DUBAU Lucas",
+     "nat": "FRA"
+    },
+    {
+     "bib": 34,
+     "ath": "matteo-garnier",
+     "name": "GARNIER Matteo",
+     "nat": "FRA"
+    },
+    {
+     "bib": 35,
+     "ath": "raul-mira-bonastre",
+     "name": "MIRA BONASTRE Raul",
+     "nat": "ESP"
+    },
+    {
+     "bib": 36,
+     "ath": "mario-junquera-san-millan",
+     "name": "JUNQUERA SAN MILLAN Mario",
+     "nat": "ESP"
+    },
+    {
+     "bib": 37,
+     "ath": "gonzalo-inguanzo-macho",
+     "name": "INGUANZO MACHO Gonzalo",
+     "nat": "ESP"
+    },
+    {
+     "bib": 38,
+     "ath": "miguel-rodriguez-novoa",
+     "name": "RODRIGUEZ NOVOA Miguel",
+     "nat": "ESP"
+    },
+    {
+     "bib": 39,
+     "ath": "unax-galan-cortazar",
+     "name": "GALAN CORTAZAR Unax",
+     "nat": "ESP"
+    },
+    {
+     "bib": 40,
+     "ath": "martin-fernandez-garcia",
+     "name": "FERNANDEZ GARCIA Martin",
+     "nat": "ESP"
+    },
+    {
+     "bib": 41,
+     "ath": "joel-pastor-teruel",
+     "name": "PASTOR TERUEL Joel",
+     "nat": "ESP"
+    },
+    {
+     "bib": 42,
+     "ath": "unax-lombrana-velasco",
+     "name": "LOMBRAÑA VELASCO Unax",
+     "nat": "ESP"
+    },
+    {
+     "bib": 43,
+     "ath": "adrian-pelaez-fernandez",
+     "name": "PELAEZ FERNANDEZ Adrian",
+     "nat": "ESP"
+    },
+    {
+     "bib": 44,
+     "ath": "kevin-kuhn",
+     "name": "KUHN Kevin",
+     "nat": "SUI"
+    },
+    {
+     "bib": 45,
+     "ath": "lars-sommer",
+     "name": "SOMMER Lars",
+     "nat": "SUI"
+    },
+    {
+     "bib": 46,
+     "ath": "hannes-degenkolb",
+     "name": "DEGENKOLB Hannes",
+     "nat": "GER"
+    },
+    {
+     "bib": 47,
+     "ath": "fabian-eder",
+     "name": "EDER Fabian",
+     "nat": "GER"
+    },
+    {
+     "bib": 48,
+     "ath": "silas-kuschla",
+     "name": "KUSCHLA Silas",
+     "nat": "GER"
+    },
+    {
+     "bib": 49,
+     "ath": "jonas-kopsel",
+     "name": "KÖPSEL Jonas",
+     "nat": "GER"
+    },
+    {
+     "bib": 50,
+     "ath": "lukas-herrmann",
+     "name": "HERRMANN Lukas",
+     "nat": "GER"
+    },
+    {
+     "bib": 51,
+     "ath": "florian-hamm",
+     "name": "HAMM Florian",
+     "nat": "GER"
+    },
+    {
+     "bib": 52,
+     "ath": "gassner-michael",
+     "name": "GAßNER Michael",
+     "nat": "GER"
+    },
+    {
+     "bib": 53,
+     "ath": "filippo-fontana",
+     "name": "FONTANA Filippo",
+     "nat": "ITA"
+    },
+    {
+     "bib": 54,
+     "ath": "gioele-bertolini",
+     "name": "BERTOLINI Gioele",
+     "nat": "ITA"
+    },
+    {
+     "bib": 55,
+     "ath": "federico-ceolin",
+     "name": "CEOLIN Federico",
+     "nat": "ITA"
+    },
+    {
+     "bib": 56,
+     "ath": "tommaso-ferri",
+     "name": "FERRI Tommaso",
+     "nat": "ITA"
+    },
+    {
+     "bib": 57,
+     "ath": "ettore-fabbro",
+     "name": "FABBRO Ettore",
+     "nat": "ITA"
+    },
+    {
+     "bib": 58,
+     "ath": "nicola-parenti",
+     "name": "PARENTI Nicola",
+     "nat": "ITA"
+    },
+    {
+     "bib": 59,
+     "ath": "filippo-cecchi",
+     "name": "CECCHI Filippo",
+     "nat": "ITA"
+    },
+    {
+     "bib": 60,
+     "ath": "simone-zecchini",
+     "name": "ZECCHINI Simone",
+     "nat": "ITA"
+    },
+    {
+     "bib": 61,
+     "ath": "cameron-mason",
+     "name": "MASON Cameron",
+     "nat": "GBR"
+    },
+    {
+     "bib": 62,
+     "ath": "thomas-mein",
+     "name": "MEIN Thomas",
+     "nat": "GBR"
+    },
+    {
+     "bib": 63,
+     "ath": "michael-boros",
+     "name": "BOROŠ Michael",
+     "nat": "CZE"
+    },
+    {
+     "bib": 64,
+     "ath": "krystof-bazant",
+     "name": "BAŽANT Kryštof",
+     "nat": "CZE"
+    },
+    {
+     "bib": 65,
+     "ath": "matyas-fiala",
+     "name": "FIALA Matyáš",
+     "nat": "CZE"
+    },
+    {
+     "bib": 66,
+     "ath": "maximilian-kerl",
+     "name": "KERL Maximilian",
+     "nat": "CZE"
+    },
+    {
+     "bib": 67,
+     "ath": "dylan-zakrajsek",
+     "name": "ZAKRAJSEK Dylan",
+     "nat": "USA"
+    },
+    {
+     "bib": 68,
+     "ath": "andrew-strohmeyer",
+     "name": "STROHMEYER Andrew",
+     "nat": "USA"
+    },
+    {
+     "bib": 69,
+     "ath": "jules-van-kempen",
+     "name": "VAN KEMPEN Jules",
+     "nat": "USA"
+    },
+    {
+     "bib": 70,
+     "ath": "calvin-conaway",
+     "name": "CONAWAY Calvin",
+     "nat": "USA"
+    },
+    {
+     "bib": 71,
+     "ath": "aidan-vollmuth",
+     "name": "VOLLMUTH Aidan",
+     "nat": "USA"
+    },
+    {
+     "bib": 72,
+     "ath": "ethan-brown",
+     "name": "BROWN Ethan",
+     "nat": "USA"
+    },
+    {
+     "bib": 73,
+     "ath": "henry-coote",
+     "name": "COOTE Henry",
+     "nat": "USA"
+    },
+    {
+     "bib": 74,
+     "ath": "carden-king",
+     "name": "KING Carden",
+     "nat": "USA"
+    },
+    {
+     "bib": 75,
+     "ath": "luke-walter",
+     "name": "WALTER Luke",
+     "nat": "USA"
+    },
+    {
+     "bib": 76,
+     "ath": "frederick-junge",
+     "name": "JUNGE Frederick",
+     "nat": "USA"
+    },
+    {
+     "bib": 77,
+     "ath": "jack-billowitz",
+     "name": "BILLOWITZ Jack",
+     "nat": "USA"
+    },
+    {
+     "bib": 78,
+     "ath": "david-risberg",
+     "name": "RISBERG David",
+     "nat": "SWE"
+    },
+    {
+     "bib": 79,
+     "ath": "paul-greijus",
+     "name": "GREIJUS Paul",
+     "nat": "SWE"
+    },
+    {
+     "bib": 80,
+     "ath": "vilmer-ekman",
+     "name": "EKMAN Vilmer",
+     "nat": "SWE"
+    },
+    {
+     "bib": 81,
+     "ath": "bailey-groenendaal",
+     "name": "GROENENDAAL Bailey",
+     "nat": "DEN"
+    },
+    {
+     "bib": 82,
+     "ath": "tyler-clark",
+     "name": "CLARK Tyler",
+     "nat": "CAN"
+    },
+    {
+     "bib": 83,
+     "ath": "rhett-bates",
+     "name": "BATES Rhett",
+     "nat": "CAN"
+    },
+    {
+     "bib": 84,
+     "ath": "mark-fagnan",
+     "name": "FAGNAN Mark",
+     "nat": "CAN"
+    },
+    {
+     "bib": 85,
+     "ath": "loic-savard",
+     "name": "SAVARD Loic",
+     "nat": "CAN"
+    },
+    {
+     "bib": 86,
+     "ath": "dovydas-luksas",
+     "name": "LUKŠAS Dovydas",
+     "nat": "LTU"
+    },
+    {
+     "bib": 87,
+     "ath": "dries-bruynseels",
+     "name": "BRUYNSEELS Dries",
+     "nat": "SVK"
+    },
+    {
+     "bib": 88,
+     "ath": "lennox-papi",
+     "name": "PAPI Lennox",
+     "nat": "LUX"
+    },
+    {
+     "bib": 89,
+     "ath": "dean-harvey",
+     "name": "HARVEY Dean",
+     "nat": "IRL"
+    }
+   ]
   }
  }
 }

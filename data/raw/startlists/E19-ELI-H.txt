@@ -1,0 +1,172 @@
+SAT 26 DEC 2026                                                                                                                        CYCLO-CROSS
+Start time: 15:10                                                                                                                           Men Elite
+
+                                                                             Entries
+    Nr Name / Team                                         NAT   YOB WCS     UCI        Nr Name / Team                           NAT   YOB WCS       UCI
+     1 VAN DER POEL Mathieu                                NED   1995   9     4      S- 33 DUBAU Lucas                           FRA   1996          240
+   WCh ALPECIN-PREMIER TECH
+     2 DEL GROSSO Tibor                                    NED   2003   3     1         34 GARNIER Matteo                        FRA   2005          297
+   NCh ALPECIN-PREMIER TECH
+
+     3 NIEUWENHUIS Joris
+       HEIZOMAT - CUBE
+                                                           NED   1996   11    9         35 MIRA BONASTRE Raul
+                                                                                             NESTA - MMR CYCLING TEAM
+                                                                                                                                 ESP   2004           25
+
+     4 HENDRIKX Mees
+       TEAM BOMBA JOIN
+                                                           NED   2000   12   13         36 JUNQUERA SAN MILLAN Mario
+                                                                                             UNICAJA - GIJON
+                                                                                                                                 ESP   1997           33
+
+     5 KAMP Ryan                                           NED   2000   26   22         37 INGUANZO MACHO Gonzalo                ESP   2001           44
+       TEAM BOMBA JOIN
+
+     6 VAN LIEROP Danny
+       HEIZOMAT - CUBE
+                                                           NED   2003   14   24         38 RODRIGUEZ NOVOA Miguel                ESP   2003           73
+
+     7 HAVERDINGS     David                                NED   2004   17   26         39 GALAN CORTAZAR Unax                   ESP   2006          140
+       ALPECIN-PREMIER TECH DEVELOPMENT TEAM
+
+     8 DELNOIJE Remon                                      NED   2001        114        40 FERNANDEZ      GARCIA Martin
+                                                                                           NESTA - MMR CYCLING TEAM
+                                                                                                                                 ESP   2008          143
+
+     9 STORMS Miel                                         NED   2002   46   126        41 PASTOR TERUEL Joel                    ESP   2007          507
+
+    10 HAVERDINGS Floris                                   NED   2006        132        42 LOMBRAÑA VELASCO Unax                 ESP   2005          540
+       METEC - SOLARWATT P/B MANTEL
+
+    11 KLIJN Nick                                          NED   2004        337        43 PELAEZ FERNANDEZ Adrian               ESP   2008
+                                                                                             UNICAJA - GIJON
+    12 NYS Thibau                                          BEL   2002   10    2         44 KUHN Kevin                            SUI   1998   8       10
+   CCh BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS                                   NCh HEIZOMAT - CUBE
+    13 VANTHOURENHOUT Michael                              BEL   1993   1     3         45 SOMMER Lars                           SUI   2002   38      49
+   WCL PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM
+
+    14 WYSEURE    Joran                                    BEL   2001   4     5         46 DEGENKOLB       Hannes                GER   2004   47      72
+       CRELAN-CORENDON                                                                     HEIZOMAT - CUBE
+
+    15 KUYPERS    Gerben
+       PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM
+                                                           BEL   2000   5     8         47 EDER Fabian                           GER   2003          108
+
+    16 MICHELS    Jente
+       ALPECIN-PREMIER TECH DEVELOPMENT TEAM
+                                                           BEL   2003   6    12         48 KUSCHLA Silas                         GER   2004          110
+
+    17 MEEUSSEN    Witse                                   BEL   2001   7    16         49 KÖPSEL   Jonas                        GER   2002          142
+       CRELAN-CORENDON                                                                     RADSPORT NAGEL CX TEAM
+
+    18 VERSTRYNGE    Emiel
+       CRELAN-CORENDON
+                                                           BEL   2002   15   17         50 HERRMANN      Lukas
+                                                                                           HEIZOMAT - CUBE
+                                                                                                                                 GER   2001          146
+
+ S- 19 VANDEBOSCH    Toon                                  BEL   1999   21   34         51 HAMM Florian                          GER   1999          197
+       CRELAN-CORENDON
+
+    20 VAN  AERT Wout
+       TEAM VISMA | LEASE A BIKE
+                                                           BEL   1994   13   37         52 GAßNER Michael                        GER   1999          256
+
+    21 VANDENBERGHE        Viktor                          BEL   2005   34   47         53 FONTANA Filippo                       ITA   2000   25      18
+       PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM                               NCh
+
+    22 JANSSEN Wout                                        BEL   2002        56         54 BERTOLINI Gioele
+                                                                                             ALE CX TEAM
+                                                                                                                                 ITA   1995   29      32
+
+    23 DE BRAUWERE Sil
+       PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM
+                                                           BEL   2005        82         55 CEOLIN Federico
+                                                                                             FAS AIRPORT SERVICES - GUERCIOTTI
+                                                                                                                                 ITA   2000           36
+
+    24 BELLENS Jarno                                       BEL   2000   23   88         56 FERRI Tommaso                         ITA   2004          130
+       BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS                                         FAS AIRPORT SERVICES - GUERCIOTTI
+
+ S- 25 DE BRUYCKERE Kay                                    BEL   2004        112        57 FABBRO Ettore                         ITA   2007          144
+       PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM                                     ALE CX TEAM
+
+    26 GROSLAMBERT Martin                                  FRA   2002   30   28         58 PARENTI Nicola                        ITA   1996          248
+       SEBMOTOBIKES CX TEAM
+
+    27 GABRIEL Timothé                                     FRA   2002   40   29         59 CECCHI Filippo                        ITA   2002          306
+       TEAM CX TPM
+
+    28 LELANDAIS Rémi                                      FRA   2002        39         60 ZECCHINI Simone                       ITA   2001          508
+       AS BIKE RACING / FRANCE LITERIE
+
+    29 DEBORD Romain
+       AS BIKE RACING / FRANCE LITERIE
+                                                           FRA   2004   35   41         61 MASON Cameron
+                                                                                       NCh 777TV CX TEAM
+                                                                                                                                 GBR   2000   2       11
+    30 DELBOVE Joris                                       FRA   2000        74         62 MEIN Thomas                           GBR   1999   18      43
+   NCh TOTALENERGIES                                                                         HOPE FACTORY RACING
+
+    31 DAVID Alexis                                        FRA   2005        77         63 BOROŠ Michael                         CZE   1992   20      20
+       AS BIKE RACING / FRANCE LITERIE                                                       KASPER CRYPTO4ME
+
+    32 ANANIE Ugo                                          FRA   2002   39   181        64 BAŽANT Kryštof                        CZE   2007   33      27
+       TEAM CX TPM                                                                     NCh
+
+
+
+
+Timing and results provided by ChronoRace                        Report created TUE 22 DEC 2026 10:19                                             Page 4/5
+SAT 26 DEC 2026                                                                                                                                      CYCLO-CROSS
+Start time: 15:10                                                                                                                                         Men Elite
+
+                                                                            Entries
+    Nr Name / Team                                     NAT   YOB WCS        UCI         Nr Name / Team                                        NAT     YOB WCS       UCI
+    65 FIALA Matyáš                                    CZE   2003            35         78 RISBERG David                                      SWE     1999   44     62
+      N                                                                                NCh
+    66 KERL Maximilian                                 CZE   2004            64         79 GREIJUS Paul                                       SWE     2005          162
+      N
+
+    67 ZAKRAJSEK Dylan                                 USA   2003            52         80 EKMAN Vilmer                                       SWE     2007          237
+          COMPETITIVE EDGE RACING                                                            LUCKY SPORT CYCLING TEAM
+
+    68 STROHMEYER Andrew                               USA   2002            58         81 GROENENDAAL Bailey                                 DEN     2003   22     30
+          COMPETITIVE EDGE RACING
+
+    69 VAN KEMPEN Jules                                USA   2002            61         82 CLARK Tyler                                        CAN     2000          23
+                                                                                       NCh
+
+    70 CONAWAY Calvin                                  USA   2006            66         83 BATES Rhett                                        CAN     2006          121
+
+    71 VOLLMUTH Aidan                                  USA   2007            83         84 FAGNAN Mark                                        CAN     1995          244
+          COMPETITIVE EDGE RACING
+
+    72 BROWN Ethan                                     USA   2008            84         85 SAVARD Loic                                        CAN     2005          447
+    73 COOTE Henry                                     USA   2006            96         86 LUKŠAS Dovydas                                     LTU     2002          180
+      N                                                                                  N
+
+    74 KING Carden                                     USA   2005           134         87 BRUYNSEELS Dries                                   SVK     2001          191
+                                                                                             BRUDEK DUKLA BRATISLAVA
+
+    75 WALTER Luke                                     USA   2006           166         88 PAPI Lennox                                        LUX     2007          179
+          COMPETITIVE EDGE RACING
+
+    76 JUNGE Frederick                                 USA   1996           176         89 HARVEY Dean                                        IRL     2003          104
+                                                                                       NCh
+
+ S- 77 BILLOWITZ Jack                                  USA   2008           258
+
+Entries / Nations: 89 / 17
+
+
+  Legend:
+  NCh: National Champion            WCL: World Cup Leader           CCh: Continental Champion              NAT: Nation   N: National Outfit         UCI: UCI Rank
+  YOB: Year of Birth                S: Substitute
+
+
+
+
+Timing and results provided by ChronoRace                    Report created TUE 22 DEC 2026 10:19                                                              Page 5/5
+
